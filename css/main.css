@@ -97,26 +97,37 @@ a:hover {
   display: inline;
 }
 
-/* filled circle: sits at the end of the typed sentence and, once the
-   first batch is in, becomes the clickable "show more" control */
-.type-cursor {
+.conn {
+  display: inline;
+}
+
+/* small filled circle: a quiet end-of-sentence mark */
+.end-mark {
   display: inline-block;
-  width: 0.62em;
-  height: 0.62em;
+  width: 0.5em;
+  height: 0.5em;
   margin-left: 0.15em;
   vertical-align: middle;
   background-color: var(--black);
   border-radius: 50%;
 }
 
-.type-cursor.more {
-  cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+/* staggered fade-in: each sentence piece starts hidden, then eases in.
+   opacity only — transform/translate can't animate on inline text
+   without breaking how the long descriptions wrap mid-sentence. */
+.menu .fade {
+  opacity: 0;
+  transition: opacity 0.22s ease;
 }
 
-.type-cursor.more:hover {
-  background-color: var(--pink);
-  transform: scale(1.15);
+.menu .fade.in {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu .fade {
+    transition: none;
+  }
 }
 
 

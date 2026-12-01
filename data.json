@@ -1,0 +1,340 @@
+{
+  "phrases": {
+    "openings": [
+      "Hush",
+      "Planned exit",
+      "Good life",
+      "Shorthand",
+      "Objects & animals",
+      "Spirit guiding",
+      "Healthy listening",
+      "One hundred horses",
+      "Private",
+      "Cinematic afterimage",
+      "Flatlight",
+      "Good dream",
+      "Forgotten",
+      "Remanence"
+    ],
+    "closings": [
+      "in hand",
+      "in magic circle",
+      "& carnage",
+      "upstream",
+      "downstream",
+      "hydrate memory",
+      "fizz",
+      "& horses",
+      "& angels",
+      "for pileup",
+      "but living",
+      "for bad dreams",
+      "parable",
+      "falsy",
+      "for milk & residue",
+      "for cruft"
+    ]
+  },
+  "projects": [
+    {
+      "title": "Small File Media Festival",
+      "shorthand": "Small File Media Festival",
+      "category": "curatorial, web",
+      "year": "2023—cur.",
+      "metadata": "Annual festival since 2020",
+      "description": "a festival proposing alternative solutions for media practice",
+      "url": "https://smallfile.ca",
+      "images": [
+        "/images/j-sfmf2024-1.jpg",
+        "/images/j-sfmf2024-2.jpg",
+        "/images/j-sfmf2024-4.jpg"
+      ]
+    },
+    {
+      "title": "XINEMA",
+      "shorthand": "XINEMA",
+      "category": "curatorial, web",
+      "year": "2023—cur.",
+      "metadata": "Grassroots collective since 2023",
+      "description": "an artist-run experi&shy;mental film series",
+      "url": "https://xinema.ca",
+      "images": [
+        "/images/j-xinema-1.jpg",
+        "/images/j-xinema-2.jpg"
+      ]
+    },
+    {
+      "title": "Atelier Fomenta",
+      "shorthand": "Atelier Fomenta",
+      "category": "web",
+      "year": "2025",
+      "metadata": "designed by Allen's Cruz [allenscruz.ca]",
+      "description": "a design studio creating objects and spaces that last",
+      "url": "https://atelierfomenta.com/",
+      "images": [
+        "/images/atelier-fomenta-1.jpg"
+      ]
+    },
+    {
+      "title": "RITUALZZZ",
+      "shorthand": "RITUALZZZ",
+      "category": "web, design",
+      "year": "2024",
+      "metadata": "w/ Fathom Sounds",
+      "description": "a spell, not a website",
+      "url": "https://ritualzzz.com/",
+      "images": [
+        "/images/j-ritualzzz-1.jpg",
+        "/images/j-ritualzzz-2.jpg",
+        "/images/j-ritualzzz-3.jpg",
+        "/images/j-ritualzzz-4.jpg",
+        "/images/j-ritualzzz-5.jpg"
+      ]
+    },
+    {
+      "title": "FLEET Mobile Studios",
+      "shorthand": "FLEET",
+      "category": "web, design",
+      "year": "2024",
+      "metadata": "w/ Other Sights for Artists",
+      "description": "a multi-year project constructing moveable studios for working artists",
+      "url": "https://www.fleetstudios.org/",
+      "images": [
+        "/images/j-fleet-1.jpg"
+      ]
+    },
+    {
+      "title": "Ella den Elzen",
+      "shorthand": "Ella den Elzen",
+      "category": "web, design",
+      "year": "2024",
+      "metadata": "w/ Ella",
+      "description": "a portfolio for Ella den Elzen, an artist and curator based in Brooklyn, NY",
+      "url": "",
+      "images": [
+        "/images/j-ella-1.jpg"
+      ]
+    },
+    {
+      "title": "Intertidal Kinning",
+      "shorthand": "Intertidal Kinning",
+      "category": "design",
+      "year": "2024",
+      "metadata": "w/ Other Sights for Artists",
+      "description": "a gathering celebrating the splendor of the Fraser Estuary",
+      "url": "",
+      "images": [
+        "/images/intertidal-kinning-1.jpg"
+      ]
+    },
+    {
+      "title": "Tene Mehodihi Adventure Map",
+      "shorthand": "Tene Mehodihi",
+      "category": "web, design",
+      "year": "2023",
+      "metadata": "w/ Tahltan Youth",
+      "description": "a map resulting from collective remem&shy;bering",
+      "url": "https://map.tenemehodihi.com/",
+      "images": [
+        "/images/j-tm-1.jpg"
+      ]
+    },
+    {
+      "title": "A Sound That Never Was",
+      "shorthand": "ASTNW",
+      "category": "web",
+      "year": "2023",
+      "metadata": "w/ The Dim Coast & designed by OTAMI-ᐅᑕᒥ [otami.ca]",
+      "description": "a digital instrument modulated by weather data and seismic activity",
+      "url": "https://astnw.net",
+      "images": [
+        "/images/j-neverwas1.jpg",
+        "/images/j-neverwas2.jpg",
+        "/images/j-neverwas3.jpg"
+      ]
+    },
+    {
+      "title": "Surges",
+      "shorthand": "Surges",
+      "category": "web",
+      "year": "2023",
+      "metadata": "w/ IOTA Institute / VUCAVU & designed by OTAMI-ᐅᑕᒥ [otami.ca]",
+      "description": "artist-designed online exhibition spaces and exper&shy;iences beyond linear visual aesthetics",
+      "url": "https://www.surges.art/",
+      "images": [
+        "/images/j-surges1.jpg",
+        "/images/j-surges2.jpg",
+        "/images/j-surges3.jpg"
+      ]
+    },
+    {
+      "title": "Deep Horse Web",
+      "shorthand": "Deep Horse",
+      "category": "web",
+      "year": "2022",
+      "metadata": "w/ Hazel Meyer / The Bows",
+      "description": "a project about horses and the affin&shy;ities humans have with horses",
+      "url": "https://www.deephorsetexts.com/",
+      "images": [
+        "/images/j-dhw1.jpg",
+        "/images/j-dhw2.jpg",
+        "/images/j-dhw3.jpg",
+        "/images/j-dhw4.jpg",
+        "/images/j-dhw5.jpg",
+        "/images/j-dhw6.jpg"
+      ]
+    },
+    {
+      "title": "Black Gold",
+      "shorthand": "Black Gold",
+      "category": "web",
+      "year": "2022",
+      "metadata": "w/ Tsēmā Igharas & designed by OTAMI-ᐅᑕᒥ [otami.ca]",
+      "description": "an examination of mining practices and the extractive industries in the colonial states of BC and Alberta",
+      "url": "https://blkgold.ca/",
+      "images": [
+        "/images/j-blkgold.jpg",
+        "/images/j-blkgold-2.jpg",
+        "/images/j-blkgold-1.jpg",
+        "/images/j-blkgold-3.jpg",
+        "/images/j-blkgold-4.jpg",
+        "/images/j-blkgold-5.jpg"
+      ]
+    },
+    {
+      "title": "Um of Water",
+      "shorthand": "Um of Water",
+      "category": "web",
+      "year": "2022",
+      "metadata": "designed by OTAMI-ᐅᑕᒥ [otami.ca]",
+      "description": "an invitation to sit, listen and be with Water",
+      "url": "",
+      "images": [
+        "/images/j-uofw1.jpg",
+        "/images/j-uofw2.jpg",
+        "/images/j-uofw3.jpg"
+      ]
+    },
+    {
+      "title": "The Bows",
+      "shorthand": "The Bows",
+      "category": "web",
+      "year": "2021",
+      "metadata": "w/ The Bows & designed by The Future [the-future.ca]",
+      "description": "an artist run centre in Mohkínstsis",
+      "url": "https://thebows.org",
+      "images": [
+        "/images/j-thebowsweb1.jpg",
+        "/images/j-thebowsweb2.jpg",
+        "/images/j-thebowsweb3.jpg"
+      ]
+    },
+    {
+      "title": "Lands to Travel Through",
+      "shorthand": "Lands to Travel Through",
+      "category": "web, design",
+      "year": "2021",
+      "metadata": "w/ Alberta Association of Artist Run Centres",
+      "description": "a trans&shy;national conference of artists and artist-run organiz&shy;ations",
+      "url": "",
+      "images": [
+        "/images/j-ltttweb1.jpg",
+        "/images/j-ltttweb2.jpg",
+        "/images/cover-photo-fr.jpg"
+      ]
+    },
+    {
+      "title": "Untunnelling Vision",
+      "shorthand": "Untunnelling Vision",
+      "category": "design",
+      "year": "2020",
+      "metadata": "w/ Jin-me Yoon",
+      "description": "a series of installations exploring the intersections of militarism, colonialism, and tourism",
+      "url": "",
+      "images": [
+        "/images/Cmag-01b-copy.jpg"
+      ]
+    },
+    {
+      "title": "crossing blue",
+      "shorthand": "crossing blue",
+      "category": "web",
+      "year": "2020",
+      "metadata": "w/ Shyra de Souza and Bogdan Cheta",
+      "description": "an interactive film res&shy;ponding to the disor&shy;ienting exper&shy;ience of moving continents",
+      "url": "",
+      "images": [
+        "/images/j-crossingblue.jpg",
+        "/images/crossing-blue-2.jpg"
+      ]
+    },
+    {
+      "title": "M:ST Performative Art",
+      "shorthand": "M:ST Performative Art",
+      "category": "web, design",
+      "year": "2020",
+      "metadata": "w/ M:ST",
+      "description": "a biannual performative art festival with off-season programming",
+      "url": "",
+      "images": [
+        "/images/j-mstweb.jpg",
+        "/images/vimeo-thumbnail-jood.jpg",
+        "/images/j-momentsafter-2.jpg"
+      ]
+    },
+    {
+      "title": "Weaver",
+      "shorthand": "Weaver",
+      "category": "web",
+      "year": "2020",
+      "metadata": "w/ Zahra and PuSh Festival",
+      "description": "a multi&shy;media dance project responding to lichen and moss",
+      "url": "",
+      "images": [
+        "/images/j-weaver1.jpg",
+        "/images/j-weaver2.jpg",
+        "/images/j-weaver3.jpg"
+      ]
+    },
+    {
+      "title": "Centre for Art Tapes",
+      "shorthand": "Centre for Art Tapes",
+      "category": "web",
+      "year": "2018",
+      "metadata": "w/ CFAT",
+      "description": "an artist-run centre that facilitates and supports artists working with electronic media",
+      "url": "",
+      "images": [
+        "/images/j-cfat.jpg",
+        "/images/j-cfat1.jpg",
+        "/images/j-cfat2.jpg",
+        "/images/j-cfat3.jpg"
+      ]
+    },
+    {
+      "title": "Not funny, too expensive",
+      "shorthand": "Not funny, too expensive",
+      "category": "web",
+      "year": "2017",
+      "metadata": "w/ M:ST Performative Art",
+      "description": "a radio play script speculating on artists being told to do “whatever you want” and “it wasn’t what we expected”",
+      "url": "",
+      "images": [
+        "/images/j-notfunny-2.jpg"
+      ]
+    },
+    {
+      "title": "CUFF.docs",
+      "shorthand": "CUFF.docs",
+      "category": "design",
+      "year": "2017",
+      "metadata": "w/ Calgary Underground Film Festival",
+      "description": "a festival showcasing the best in non-fiction films.",
+      "url": "",
+      "images": [
+        "/images/cuff-generic-slide-01-12-sunset.jpg",
+        "/images/j-cuffdocs2019-2.jpg"
+      ]
+    }
+  ]
+}
