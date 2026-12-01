@@ -1,32 +1,25 @@
-const sheetId = '1w10Z4aiZABMsu47t93x7Ire7xlTV4nq8colp7OG_JAE';
-const apiKey = 'AIzaSyDNFXGwkDlGVMkOLFdob9X7j3IPyExLOhQ';
-
-const ranges = {
-  projects: 'projects!A2:H',
-  phrases: 'phrases!A2:B'
-};
-
 const navDiv = document.getElementById('nav');
 const aboutBox = document.getElementById('qabout');
 const floatLayer = document.getElementById('float-layer');
 
 let projects = [];
+let phrases = { openings: [], closings: [] };
 let imageManifest = {};
 
 init();
 
 async function init() {
   try {
-    const [projectsRows, phrasesRows, manifest] = await Promise.all([
-      fetchSheetRange(ranges.projects),
-      fetchSheetRange(ranges.phrases),
+    const [data, manifest] = await Promise.all([
+      fetchData(),
       fetchImageManifest()
     ]);
 
     imageManifest = manifest;
-    projects = normalizeProjects(projectsRows);
+    phrases = data.phrases || phrases;
+    projects = normalizeProjects(data.projects || []);
 
-    renderNav(projects, phrasesRows);
+    renderNav(projects, phrases);
 
     setupNavigation();
     setupOutsideClicks();
@@ -40,6 +33,11 @@ async function init() {
   }
 }
 
+async function fetchData() {
+  const res = await fetch('data.json');
+  return res.json();
+}
+
 async function fetchImageManifest() {
   try {
     const res = await fetch('images-manifest.json');
@@ -49,89 +47,51 @@ async function fetchImageManifest() {
   }
 }
 
-async function fetchSheetRange(range) {
-  const url = `https://sheets.googleapis.com/v4/spreadsheets/${sheetId}/values/${range}?key=${apiKey}`;
-  const res = await fetch(url);
-  const json = await res.json();
-  return json.values || [];
-}
-
 function pick(arr) {
   return arr[Math.floor(Math.random() * arr.length)];
 }
 
-function normalizeProjects(rows) {
-  return rows
-    .map((row, index) => {
-      const [
-        title,
-        shorthand,
-        category,
-        year,
-        metadata,
-        description,
-        url,
-        images
-      ] = row;
-
-      if (!title || !shorthand) return null;
-
-      const slug = shorthand
+// data.json projects are plain objects; derive a routing slug from the
+// shorthand and drop any entry missing a title/shorthand.
+function normalizeProjects(items) {
+  return items
+    .filter(p => p && p.title && p.shorthand)
+    .map((p, index) => {
+      const slug = p.shorthand
         .toLowerCase()
         .replace(/[^a-z0-9]+/g, '-')
         .replace(/(^-|-$)/g, '');
-
-      return {
-        index,
-        slug: slug || `project-${index}`,
-        title,
-        shorthand,
-        category,
-        year,
-        metadata,
-        description,
-        url,
-        images: images
-          ? images.split(',').map(i => i.trim())
-          : []
-      };
-    })
-    .filter(Boolean);
+      return { ...p, index, slug: slug || `project-${index}`, images: p.images || [] };
+    });
 }
 
 // Trims trailing punctuation/whitespace so project descriptions join
-// cleanly into one sentence — case is left as-is from the sheet.
+// cleanly into one sentence — case (acronyms, names) is left untouched.
 function cleanDescription(desc) {
   return (desc || 'more soon')
     .trim()
     .replace(/[.\s]+$/, '');
 }
 
-// Convert a phrase/description HTML string to plain text. This resolves
-// entities like &shy; into their actual characters (a soft hyphen stays
-// a soft hyphen), so typing it out char-by-char preserves the manual
-// hyphenation the descriptions rely on.
-function htmlToText(html) {
-  const tmp = document.createElement('div');
-  tmp.innerHTML = html;
-  return tmp.textContent || '';
+function pickPhrase() {
+  const open = pick(phrases.openings) || '';
+  const close = pick(phrases.closings) || '';
+  return [open, close].filter(Boolean).join(' ');
 }
 
-const INITIAL_COUNT = 7;
-const TYPE_SPEED = 18; // ms per character
+const FADE_STAGGER = 15; // ms between each piece fading in
 
-function renderNav(projects, phraseRows) {
+// Renders the whole sentence into the DOM immediately (readable from the
+// first frame, good for scanning / SEO / screen readers), then runs a
+// quick staggered opacity fade so it feels composed rather than mechanical.
+function renderNav(projects, phrases) {
   navDiv.innerHTML = '';
+  const pieces = [];
 
-  // filled circle acts as both typing cursor and "show more" control
-  const cursor = document.createElement('span');
-  cursor.className = 'type-cursor';
-  cursor.setAttribute('role', 'button');
-  cursor.setAttribute('aria-label', 'Reveal remaining projects');
-  cursor.tabIndex = 0;
-  navDiv.appendChild(cursor);
+  const addPiece = el => { navDiv.appendChild(el); pieces.push(el); };
+  const addText = str => navDiv.appendChild(document.createTextNode(str));
 
-  // ── phrase + colon, wrapped so #about still routes to the bio view ──
+  // phrase + colon, wrapped so #about still routes to the bio view
   const aboutSpan = document.createElement('span');
   aboutSpan.id = 'about';
   aboutSpan.className = 'menu-item active';
@@ -140,120 +100,42 @@ function renderNav(projects, phraseRows) {
   const aSpan = document.createElement('span');
   aSpan.id = 'a';
   aSpan.className = 'menu-text';
+  aSpan.textContent = pickPhrase();
   aboutSpan.appendChild(aSpan);
-
-  const colonNode = document.createTextNode('');
-  aboutSpan.appendChild(colonNode);
-  navDiv.insertBefore(aboutSpan, cursor);
-
-  const phraseText = htmlToText(pickPhrase(phraseRows));
-
-  // A "step" is a single character appended to a specific node.
-  const initialSteps = [];
-  const restSteps = [];
-  const pushChars = (steps, node, str) => {
-    for (const ch of str) steps.push({ node, ch });
-  };
-
-  pushChars(initialSteps, aSpan, phraseText);
-  pushChars(initialSteps, colonNode, ': ');
+  aboutSpan.appendChild(document.createTextNode(': '));
+  addPiece(aboutSpan);
 
   const total = projects.length;
-  const shown = Math.min(INITIAL_COUNT, total);
-  const hasMore = total > INITIAL_COUNT;
-
-  // connector that precedes project i in the full sentence
-  const connectorFor = i => (i === total - 1 ? ', and ' : ', ');
-
-  // build a project span (empty) inserted before the cursor
-  const makeProjectSpan = project => {
+  projects.forEach((project, i) => {
+    if (i > 0) {
+      const conn = document.createElement('span');
+      conn.className = 'conn';
+      conn.textContent = i === total - 1 ? ', and ' : ', ';
+      addPiece(conn);
+    }
     const item = document.createElement('span');
     item.className = 'menu-item';
     item.dataset.slug = project.slug;
-    navDiv.insertBefore(item, cursor);
-    return item;
-  };
-  const makeConnectorNode = () => {
-    const node = document.createTextNode('');
-    navDiv.insertBefore(node, cursor);
-    return node;
-  };
-
-  // First batch (up to INITIAL_COUNT). connectorFor handles the ", and "
-  // before the final item when the list isn't long enough to truncate.
-  projects.slice(0, shown).forEach((project, i) => {
-    if (i > 0) pushChars(initialSteps, makeConnectorNode(), connectorFor(i));
-    pushChars(initialSteps, makeProjectSpan(project), htmlToText(cleanDescription(project.description)));
+    item.innerHTML = cleanDescription(project.description);
+    addPiece(item);
   });
 
-  // Ellipsis node lives between the shown batch and the rest
-  let ellipsisNode = null;
-  if (hasMore) {
-    ellipsisNode = makeConnectorNode();
-    pushChars(initialSteps, ellipsisNode, '…');
-  } else {
-    pushChars(initialSteps, makeConnectorNode(), '.');
-  }
+  // small filled circle as a quiet end-of-sentence mark
+  const end = document.createElement('span');
+  end.className = 'end-mark';
+  addPiece(end);
+  addText('');
 
-  // Remaining batch, queued for when the circle is clicked
-  if (hasMore) {
-    projects.slice(shown).forEach((project, idx) => {
-      const i = shown + idx;
-      pushChars(restSteps, makeConnectorNode(), connectorFor(i));
-      pushChars(restSteps, makeProjectSpan(project), htmlToText(cleanDescription(project.description)));
-    });
-    pushChars(restSteps, makeConnectorNode(), '.');
-  }
-
-  let typing = false;
-  let expanded = !hasMore;
-
-  const runSteps = (steps, done) => {
-    typing = true;
-    let i = 0;
-    const step = () => {
-      if (i >= steps.length) {
-        typing = false;
-        if (done) done();
-        return;
-      }
-      const { node, ch } = steps[i++];
-      node.textContent += ch;
-      setTimeout(step, TYPE_SPEED);
-    };
-    step();
-  };
-
-  const expand = () => {
-    if (typing || expanded) return;
-    expanded = true;
-    if (ellipsisNode) ellipsisNode.textContent = '';
-    cursor.classList.remove('more');
-    runSteps(restSteps);
-  };
-
-  cursor.addEventListener('click', expand);
-  cursor.addEventListener('keydown', e => {
-    if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault();
-      expand();
-    }
+  // stagger the fade-in across every piece
+  pieces.forEach((el, i) => {
+    el.classList.add('fade');
+    el.style.transitionDelay = `${i * FADE_STAGGER}ms`;
   });
-
-  runSteps(initialSteps, () => {
-    if (hasMore) cursor.classList.add('more');
-  });
-}
-
-function pickPhrase(rows) {
-  if (!rows || !rows.length) return '';
-  const openings = [];
-  const closings = [];
-  rows.forEach(([open, close]) => {
-    if (open) openings.push(open);
-    if (close) closings.push(close);
-  });
-  return pick(openings) + (pick(closings) || '');
+  requestAnimationFrame(() =>
+    requestAnimationFrame(() =>
+      pieces.forEach(el => el.classList.add('in'))
+    )
+  );
 }
 
 // Smallest available variant for a given project image — used for the
