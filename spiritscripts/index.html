@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XANADU</title>
+  <link href="spiritscripts/css/main.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+  <div class="debug-display hidden" id="debug">
+    <div id="miniGrid"></div>
+    <p id="navigation-counter"></p>
+    <div id="embracedList">
+    </div>
+  </div>
+  <a id="toggle">Open map</a>
+  <div id="inventoryBar"></div>
+  <div id="centerDisplay">
+    <div id="contentWrapper">
+      <span id="value2"></span>
+    </div>
+  </div>
+  <div id="imgDisplay">
+    <div class="card" id="card">
+      <div class="card-face card-back">
+        <img id="activeBackImage" src="spiritscripts/images/secondary/cardback1.png" alt="">
+        <div id="controls">
+          <button class="nav-button" id="up">N</button>
+          <button class="nav-button" id="down">S</button>
+          <button class="nav-button" id="left">W</button>
+          <button class="nav-button" id="right">E</button>
+        </div>
+      </div>
+      <div class="card-face card-front">
+        <img id="activeImage" alt="">
+        <div id="cardPhrase"><span></span></div>
+        <div id="effectTags"></div>
+        <div id="options">
+          <button id="affirmationButton1">...</button>
+          <div id="affirmationTitle">or</div>
+          <button id="affirmationButton2">...</button>
+        </div>
+      </div>
+    </div>
+    <div id="elanLayer"></div>
+  </div>
+  <ul id="embracedPhrases">
+    <li class="small-header">
+      <p class="small-header">I enter. </p>
+    </li>
+  </ul>
+  <script type="module" src="spiritscripts/js/main.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"3645a134cee7403c95ad8f9fd18a10c6","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>

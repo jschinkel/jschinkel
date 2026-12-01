@@ -1,0 +1,1502 @@
+[
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "paltry",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "I accept and move on from paltry."
+            },
+            {
+                "word": "leave",
+                "phrase": "I leave deeply and reflect on paltry."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "relaxation",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "I discard and move on from relaxation."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon deeply and reflect on relaxation."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "heads",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember and move on from heads."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject deeply and reflect on heads."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "four",
+        "affirmations": [
+            {
+                "word": "forget",
+                "phrase": "I forget and move on from four."
+            },
+            {
+                "word": "study",
+                "phrase": "I study deeply and reflect on four."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "vigorousness",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "I grasp and move on from vigorousness."
+            },
+            {
+                "word": "welcome",
+                "phrase": "I welcome deeply and reflect on vigorousness."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "ground",
+        "affirmations": [
+            {
+                "word": "release",
+                "phrase": "I release and move on from ground."
+            },
+            {
+                "word": "accept",
+                "phrase": "I accept deeply and reflect on ground."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "swank",
+        "affirmations": [
+            {
+                "word": "ignore",
+                "phrase": "I ignore and move on from swank."
+            },
+            {
+                "word": "accept",
+                "phrase": "I accept deeply and reflect on swank."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "accessibility",
+        "affirmations": [
+            {
+                "word": "ignore",
+                "phrase": "I ignore and move on from accessibility."
+            },
+            {
+                "word": "forget",
+                "phrase": "I forget deeply and reflect on accessibility."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "invention",
+        "affirmations": [
+            {
+                "word": "release",
+                "phrase": "I release and move on from invention."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject deeply and reflect on invention."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "animals",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember and move on from animals."
+            },
+            {
+                "word": "question",
+                "phrase": "I question deeply and reflect on animals."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "teams",
+        "affirmations": [
+            {
+                "word": "release",
+                "phrase": "I release and move on from teams."
+            },
+            {
+                "word": "take",
+                "phrase": "I take deeply and reflect on teams."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image5.jpg",
+        "phrase": "maliciousness",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "I welcome and move on from maliciousness."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore deeply and reflect on maliciousness."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "judiciousness",
+        "affirmations": [
+            {
+                "word": "ignore",
+                "phrase": "I ignore and move on from judiciousness."
+            },
+            {
+                "word": "follow",
+                "phrase": "I follow deeply and reflect on judiciousness."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "youth",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "I follow and move on from youth."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon deeply and reflect on youth."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "freedom",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study and move on from freedom."
+            },
+            {
+                "word": "embrace",
+                "phrase": "I embrace deeply and reflect on freedom."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image7.jpg",
+        "phrase": "ritz",
+        "affirmations": [
+            {
+                "word": "leave",
+                "phrase": "I leave and move on from ritz."
+            },
+            {
+                "word": "forget",
+                "phrase": "I forget deeply and reflect on ritz."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image7.jpg",
+        "phrase": "taste",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "I discard and move on from taste."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject deeply and reflect on taste."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "can-do",
+        "affirmations": [
+            {
+                "word": "reject",
+                "phrase": "I reject and move on from can-do."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore deeply and reflect on can-do."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "shame",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "I embrace and move on from shame."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon deeply and reflect on shame."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image5.jpg",
+        "phrase": "spectacle",
+        "affirmations": [
+            {
+                "word": "question",
+                "phrase": "I question and move on from spectacle."
+            },
+            {
+                "word": "forget",
+                "phrase": "I forget deeply and reflect on spectacle."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image5.jpg",
+        "phrase": "stains",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study and move on from stains."
+            },
+            {
+                "word": "grasp",
+                "phrase": "I grasp deeply and reflect on stains."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "curtains",
+        "affirmations": [
+            {
+                "word": "forget",
+                "phrase": "I forget and move on from curtains."
+            },
+            {
+                "word": "release",
+                "phrase": "I release deeply and reflect on curtains."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "arithmetic",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study and move on from arithmetic."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon deeply and reflect on arithmetic."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "care",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "I embrace and move on from care."
+            },
+            {
+                "word": "take",
+                "phrase": "I take deeply and reflect on care."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "eggnog",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "I embrace and move on from eggnog."
+            },
+            {
+                "word": "question",
+                "phrase": "I question deeply and reflect on eggnog."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image5.jpg",
+        "phrase": "beef",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "I grasp and move on from beef."
+            },
+            {
+                "word": "follow",
+                "phrase": "I follow deeply and reflect on beef."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image5.jpg",
+        "phrase": "quickness",
+        "affirmations": [
+            {
+                "word": "reject",
+                "phrase": "I reject and move on from quickness."
+            },
+            {
+                "word": "follow",
+                "phrase": "I follow deeply and reflect on quickness."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image5.jpg",
+        "phrase": "odd",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study and move on from odd."
+            },
+            {
+                "word": "take",
+                "phrase": "I take deeply and reflect on odd."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image7.jpg",
+        "phrase": "knowing",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember and move on from knowing."
+            },
+            {
+                "word": "follow",
+                "phrase": "I follow deeply and reflect on knowing."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "toothpaste",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "I take and move on from toothpaste."
+            },
+            {
+                "word": "remember",
+                "phrase": "I remember deeply and reflect on toothpaste."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image5.jpg",
+        "phrase": "coordinates",
+        "affirmations": [
+            {
+                "word": "ignore",
+                "phrase": "I ignore and move on from coordinates."
+            },
+            {
+                "word": "question",
+                "phrase": "I question deeply and reflect on coordinates."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "dogs",
+        "affirmations": [
+            {
+                "word": "abandon",
+                "phrase": "I abandon and move on from dogs."
+            },
+            {
+                "word": "accept",
+                "phrase": "I accept deeply and reflect on dogs."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "unknowing",
+        "affirmations": [
+            {
+                "word": "forget",
+                "phrase": "I forget and move on from unknowing."
+            },
+            {
+                "word": "question",
+                "phrase": "I question deeply and reflect on unknowing."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image5.jpg",
+        "phrase": "aging",
+        "affirmations": [
+            {
+                "word": "leave",
+                "phrase": "I leave and move on from aging."
+            },
+            {
+                "word": "question",
+                "phrase": "I question deeply and reflect on aging."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "discovery",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember and move on from discovery."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject deeply and reflect on discovery."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "chaos",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "I take and move on from chaos."
+            },
+            {
+                "word": "remember",
+                "phrase": "I remember deeply and reflect on chaos."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "tranquility",
+        "affirmations": [
+            {
+                "word": "leave",
+                "phrase": "I leave and move on from tranquility."
+            },
+            {
+                "word": "question",
+                "phrase": "I question deeply and reflect on tranquility."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "truth",
+        "affirmations": [
+            {
+                "word": "abandon",
+                "phrase": "I abandon and move on from truth."
+            },
+            {
+                "word": "question",
+                "phrase": "I question deeply and reflect on truth."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "growth",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "I grasp and move on from growth."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon deeply and reflect on growth."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "solitude",
+        "affirmations": [
+            {
+                "word": "leave",
+                "phrase": "I leave and move on from solitude."
+            },
+            {
+                "word": "welcome",
+                "phrase": "I welcome deeply and reflect on solitude."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image6.jpg",
+        "phrase": "wisdom",
+        "affirmations": [
+            {
+                "word": "release",
+                "phrase": "I release and move on from wisdom."
+            },
+            {
+                "word": "take",
+                "phrase": "I take deeply and reflect on wisdom."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "memory",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study and move on from memory."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject deeply and reflect on memory."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image6.jpg",
+        "phrase": "time",
+        "affirmations": [
+            {
+                "word": "abandon",
+                "phrase": "I abandon and move on from time."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore deeply and reflect on time."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image7.jpg",
+        "phrase": "hope",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "I accept and move on from hope."
+            },
+            {
+                "word": "forget",
+                "phrase": "I forget deeply and reflect on hope."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "joy",
+        "affirmations": [
+            {
+                "word": "abandon",
+                "phrase": "I abandon and move on from joy."
+            },
+            {
+                "word": "release",
+                "phrase": "I release deeply and reflect on joy."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image6.jpg",
+        "phrase": "loss",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember and move on from loss."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject deeply and reflect on loss."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image7.jpg",
+        "phrase": "light",
+        "affirmations": [
+            {
+                "word": "forget",
+                "phrase": "I forget and move on from light."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore deeply and reflect on light."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "shadows",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember and move on from shadows."
+            },
+            {
+                "word": "follow",
+                "phrase": "I follow deeply and reflect on shadows."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "clarity",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "I accept and move on from clarity."
+            },
+            {
+                "word": "remember",
+                "phrase": "I remember deeply and reflect on clarity."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "confusion",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "I grasp and move on from confusion."
+            },
+            {
+                "word": "leave",
+                "phrase": "I leave deeply and reflect on confusion."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "strength",
+        "affirmations": [
+            {
+                "word": "question",
+                "phrase": "I question and move on from strength."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon deeply and reflect on strength."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "weakness",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study and move on from weakness."
+            },
+            {
+                "word": "remember",
+                "phrase": "I remember deeply and reflect on weakness."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "balance",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember and move on from balance."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon deeply and reflect on balance."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "imagination",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "I take and move on from imagination."
+            },
+            {
+                "word": "forget",
+                "phrase": "I forget deeply and reflect on imagination."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "reality",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "I grasp and move on from reality."
+            },
+            {
+                "word": "discard",
+                "phrase": "I discard deeply and reflect on reality."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "illusion",
+        "affirmations": [
+            {
+                "word": "leave",
+                "phrase": "I leave and move on from illusion."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore deeply and reflect on illusion."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image6.jpg",
+        "phrase": "dreams",
+        "affirmations": [
+            {
+                "word": "question",
+                "phrase": "I question and move on from dreams."
+            },
+            {
+                "word": "accept",
+                "phrase": "I accept deeply and reflect on dreams."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "nightmares",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "I welcome and move on from nightmares."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject deeply and reflect on nightmares."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "life",
+        "affirmations": [
+            {
+                "word": "reject",
+                "phrase": "I reject and move on from life."
+            },
+            {
+                "word": "take",
+                "phrase": "I take deeply and reflect on life."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "death",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "I follow death."
+            },
+            {
+                "word": "resist",
+                "phrase": "I reject and move on from death."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "order",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "I discard and move on from order."
+            },
+            {
+                "word": "accept",
+                "phrase": "I accept deeply and reflect on order."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "entropy",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study and move on from entropy."
+            },
+            {
+                "word": "take",
+                "phrase": "I take deeply and reflect on entropy."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image6.jpg",
+        "phrase": "connection",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "I follow and move on from connection."
+            },
+            {
+                "word": "accept",
+                "phrase": "I accept deeply and reflect on connection."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image6.jpg",
+        "phrase": "distance",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "I accept and move on from distance."
+            },
+            {
+                "word": "leave",
+                "phrase": "I leave deeply and reflect on distance."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "patience",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "I embrace and move on from patience."
+            },
+            {
+                "word": "welcome",
+                "phrase": "I welcome deeply and reflect on patience."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "urgency",
+        "affirmations": [
+            {
+                "word": "reject",
+                "phrase": "I reject and move on from urgency."
+            },
+            {
+                "word": "embrace",
+                "phrase": "I embrace deeply and reflect on urgency."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "energy",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "I welcome and move on from energy."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject deeply and reflect on energy."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "calm",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "I embrace and move on from calm."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon deeply and reflect on calm."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "conflict",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "I take and move on from conflict."
+            },
+            {
+                "word": "release",
+                "phrase": "I release deeply and reflect on conflict."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "harmony",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "I take and move on from harmony."
+            },
+            {
+                "word": "accept",
+                "phrase": "I accept deeply and reflect on harmony."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "knowledge",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "I accept and move on from knowledge."
+            },
+            {
+                "word": "grasp",
+                "phrase": "I grasp deeply and reflect on knowledge."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "ignorance",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "I discard and move on from ignorance."
+            },
+            {
+                "word": "follow",
+                "phrase": "I follow deeply and reflect on ignorance."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "acceptance",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "I embrace and move on from acceptance."
+            },
+            {
+                "word": "release",
+                "phrase": "I release deeply and reflect on acceptance."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "resistance",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "I follow and move on from resistance."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore deeply and reflect on resistance."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "creation",
+        "affirmations": [
+            {
+                "word": "release",
+                "phrase": "I release and move on from creation."
+            },
+            {
+                "word": "leave",
+                "phrase": "I leave deeply and reflect on creation."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image6.jpg",
+        "phrase": "destruction",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "I accept and move on from destruction."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject deeply and reflect on destruction."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "celebration",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "I grasp and move on from celebration."
+            },
+            {
+                "word": "remember",
+                "phrase": "I remember deeply and reflect on celebration."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "mourning",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember and move on from mourning."
+            },
+            {
+                "word": "release",
+                "phrase": "I release deeply and reflect on mourning."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image7.jpg",
+        "phrase": "simplicity",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "I discard and move on from simplicity."
+            },
+            {
+                "word": "welcome",
+                "phrase": "I welcome deeply and reflect on simplicity."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "complexity",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "I grasp and move on from complexity."
+            },
+            {
+                "word": "question",
+                "phrase": "I question deeply and reflect on complexity."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image6.jpg",
+        "phrase": "movement",
+        "affirmations": [
+            {
+                "word": "ignore",
+                "phrase": "I ignore and move on from movement."
+            },
+            {
+                "word": "discard",
+                "phrase": "I discard deeply and reflect on movement."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "stillness",
+        "affirmations": [
+            {
+                "word": "forget",
+                "phrase": "I forget and move on from stillness."
+            },
+            {
+                "word": "question",
+                "phrase": "I question deeply and reflect on stillness."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "vision",
+        "affirmations": [
+            {
+                "word": "reject",
+                "phrase": "I reject and move on from vision."
+            },
+            {
+                "word": "grasp",
+                "phrase": "I grasp deeply and reflect on vision."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "blindness",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "I discard and move on from blindness."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore deeply and reflect on blindness."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "desire",
+        "affirmations": [
+            {
+                "word": "abandon",
+                "phrase": "I abandon and move on from desire."
+            },
+            {
+                "word": "remember",
+                "phrase": "I remember deeply and reflect on desire."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "indifference",
+        "affirmations": [
+            {
+                "word": "forget",
+                "phrase": "I forget and move on from indifference."
+            },
+            {
+                "word": "discard",
+                "phrase": "I discard deeply and reflect on indifference."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "paltry",
+        "affirmations": [
+            {
+                "word": "abandon",
+                "phrase": "I abandon and move on from paltry."
+            },
+            {
+                "word": "remember",
+                "phrase": "I remember deeply and reflect on paltry."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "relaxation",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "I embrace and move on from relaxation."
+            },
+            {
+                "word": "study",
+                "phrase": "I study deeply and reflect on relaxation."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "heads",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember and move on from heads."
+            },
+            {
+                "word": "forget",
+                "phrase": "I forget deeply and reflect on heads."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image7.jpg",
+        "phrase": "four",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "I welcome and move on from four."
+            },
+            {
+                "word": "follow",
+                "phrase": "I follow deeply and reflect on four."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "vigorousness",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study and move on from vigorousness."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject deeply and reflect on vigorousness."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image1.jpg",
+        "phrase": "ground",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "I discard and move on from ground."
+            },
+            {
+                "word": "follow",
+                "phrase": "I follow deeply and reflect on ground."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "swank",
+        "affirmations": [
+            {
+                "word": "forget",
+                "phrase": "I forget and move on from swank."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject deeply and reflect on swank."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image7.jpg",
+        "phrase": "accessibility",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "I embrace and move on from accessibility."
+            },
+            {
+                "word": "forget",
+                "phrase": "I forget deeply and reflect on accessibility."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "invention",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "I follow and move on from invention."
+            },
+            {
+                "word": "discard",
+                "phrase": "I discard deeply and reflect on invention."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image3.jpg",
+        "phrase": "animals",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "I follow and move on from animals."
+            },
+            {
+                "word": "embrace",
+                "phrase": "I embrace deeply and reflect on animals."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "teams",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "I embrace and move on from teams."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon deeply and reflect on teams."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest2.png",
+        "image2": "images/primary/image2.jpg",
+        "phrase": "maliciousness",
+        "affirmations": [
+            {
+                "word": "forget",
+                "phrase": "I forget and move on from maliciousness."
+            },
+            {
+                "word": "follow",
+                "phrase": "I follow deeply and reflect on maliciousness."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest3.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "judiciousness",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "I welcome and move on from judiciousness."
+            },
+            {
+                "word": "embrace",
+                "phrase": "I embrace deeply and reflect on judiciousness."
+            }
+        ]
+    },
+    {
+        "image1": "images/maps/toptest1.png",
+        "image2": "images/primary/image4.jpg",
+        "phrase": "youth",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "I take and move on from youth."
+            },
+            {
+                "word": "discard",
+                "phrase": "I discard deeply and reflect on youth."
+            }
+        ]
+    }
+]

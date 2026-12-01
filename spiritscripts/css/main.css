@@ -1,0 +1,740 @@
+/* =========================
+   Fonts
+========================= */
+
+@font-face {
+  font-family: 'Sinistre';
+  src: url('../fonts/Sinistre-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* =========================
+   Base
+========================= */
+
+body {
+  color: #51e516;
+  background-color: #051005;
+  font-family: 'Sinistre', Georgia, serif;
+  font-synthesis: style;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  --accent: orange;
+}
+
+img {
+  pointer-events: none;
+  user-select: none;
+}
+
+p, ul {
+  margin: 0;
+}
+
+li {
+  display: inline;
+}
+
+a {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* =========================
+   Card
+========================= */
+
+#imgDisplay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 0;
+  pointer-events: none;
+  perspective: 1500px;
+  opacity: 0;
+}
+
+.card {
+  position: relative;
+  max-width: 80vw;
+  width: 480px;
+  max-height: 60vh;
+  aspect-ratio: 1 / 1;
+  transform-style: preserve-3d;
+  transition: transform 1.2s cubic-bezier(0.45, 0.05, 0.55, 0.95);
+}
+
+/* face-down by default */
+.card.face-down {
+  transform: rotateY(0deg);
+}
+
+/* face-up when active */
+.card.face-up {
+  transform: rotateY(180deg);
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  transform-style: preserve-3d;
+}
+
+.card-face img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* front must be rotated */
+.card-front {
+  transform: rotateY(180deg);
+}
+
+/* Explicitly set back to 0 */
+.card-back {
+  transform: rotateY(0deg);
+}
+
+/* =========================
+   Card Sheen
+========================= */
+
+@keyframes sheen-sweep {
+  0%   { opacity: 0; background-position: -100% 0; }
+  30%  { opacity: 0; }
+  50%  { opacity: 1; background-position: 50% 0; }
+  70%  { opacity: 0; }
+  100% { opacity: 0; background-position: 200% 0; }
+}
+
+.card-face::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 15%,
+    rgba(255, 255, 255, 0.38) 48%,
+    rgba(255, 255, 255, 0.12) 52%,
+    transparent 85%
+  );
+  background-size: 250% 100%;
+  opacity: 0;
+  z-index: 10;
+  mix-blend-mode: screen;
+}
+
+.card.flipping .card-face::after {
+  animation: sheen-sweep 1.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) forwards;
+}
+
+/* =========================
+   Card Phrase & Effects
+========================= */
+.card-front #cardPhrase {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 22px 16px 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.card-front #cardPhrase span {
+  display: inline-block;
+  color: #51e516;
+  font-family: 'Sinistre', Georgia, serif;
+  font-size: clamp(14px, 2vw, 22px);
+  line-height: 1.3;
+  padding: 8px 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  max-width: 88%;
+  text-align: center;
+  background-color: rgba(15, 15, 15, 0.6);
+}
+
+/* Effect tags — horizontal row, bottom-right of card */
+.card-front #effectTags {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  align-items: center;
+  z-index: 4;
+}
+
+.card-front .effect-tag {
+  padding: 4px 7px;
+  font-size: 0.95rem;
+  color: #51e516;
+  background-color: rgba(15, 15, 15, 0.6);
+}
+
+
+
+/* =========================
+   Debug / Map
+========================= */
+
+.debug-display {
+  position: relative;
+  z-index: 10;
+  max-width: 220px;
+  padding: 10px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.85em;
+}
+
+.debug-display.hidden {
+  display: none;
+}
+
+#toggle {
+  position: relative;
+  z-index: 150;
+  padding: 10px;
+  cursor: pointer;
+  background-color: #212320;
+  border: 1px solid #51e516;
+  color: #51e516;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.85em;
+}
+
+#toggle:hover {
+  background-color: #51e516;
+  color: #212320;
+}
+
+#miniGrid {
+  display: grid;
+  grid-template-columns: repeat(10, 20px);
+  grid-template-rows: repeat(10, 20px);
+  position: relative;
+  width: 200px;
+  height: 200px;
+}
+
+.cell {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #51e516;
+  background-color: #212320;
+  position: relative;
+}
+
+.visited-cell {
+  background-color: #8b0000 !important;
+  background-image: none !important;
+  border: 2px solid #ff0000;
+}
+
+.blocked-cell {
+  background-color: #444;
+}
+
+/* Atmosphere background tints (subtle, layerable) */
+.atmosphere-liminal {
+  background: linear-gradient(135deg, rgba(147, 197, 253, 0.2) 0%, rgba(147, 197, 253, 0.1) 100%);
+}
+
+.atmosphere-residual {
+  background: linear-gradient(135deg, rgba(251, 146, 60, 0.2) 0%, rgba(251, 146, 60, 0.1) 100%);
+}
+
+.atmosphere-potential {
+  background: linear-gradient(135deg, rgba(134, 239, 172, 0.2) 0%, rgba(134, 239, 172, 0.1) 100%);
+}
+
+.atmosphere-archive {
+  background: linear-gradient(135deg, rgba(196, 181, 253, 0.2) 0%, rgba(196, 181, 253, 0.1) 100%);
+}
+
+/* Trace and manifestation cells */
+.trace-cell {
+  position: relative;
+}
+
+.manifestation-cell {
+  position: relative;
+}
+
+#currentIndicator {
+  position: absolute;
+  width: 19px;
+  height: 19px;
+  border: 1px solid #51e516;
+  background-color: #16e5d4;
+  transition: transform 1s ease;
+  pointer-events: none;
+}
+
+#navigation-counter {
+  margin-top: 5px;
+}
+
+#embracedPhrases {
+  margin: 0;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 20px 16px;
+  height: 18vh;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 1.3em;
+  line-height: 1.7;
+  cursor: pointer;
+  transition: height 0.4s ease, background-color 0.4s ease;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 40%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 40%);
+  user-select: none;
+  -webkit-user-select: none;
+  pointer-events: auto;
+}
+
+/* The inner ul flows as inline text — override flex from parent */
+#embracedPhrases ul {
+  display: block;
+}
+
+#embracedPhrases.expanded {
+  height: 100vh;
+  overflow-y: auto;
+  background-color: #0f0f0f;
+  z-index: 9000;
+  -webkit-mask-image: none;
+  mask-image: none;
+  cursor: default;
+  padding-top: 40px;
+}
+
+/* =========================
+   Center Display
+========================= */
+
+#centerDisplay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+#contentWrapper {
+  position: fixed;
+  top: 0;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  align-content: center;
+  justify-content: flex-start;
+  margin-top: 15VH;
+  width: 100vw;
+  height: 50vh;
+  opacity: 0;
+}
+
+/* =========================
+   Phrase
+========================= */
+
+#value2 {
+  z-index: 1;
+  font-family: 'Sinistre', Georgia, serif;
+  font-size: 35px;
+  line-height: 1.2;
+  padding: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* =========================
+   Navigation — on card back
+========================= */
+
+#controls {
+  position: absolute;
+  inset: 0;
+  z-index: 100;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+#controls.visible {
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.nav-button {
+  position: absolute;
+  border: none;
+  padding: 4px 8px;
+  background: transparent;
+  color: var(--accent, orange);
+  pointer-events: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: 'Sinistre', Georgia, serif;
+  font-size: 66px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  z-index: 150;
+}
+
+.nav-button .emanata {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  width: 120px;
+  height: 120px;
+}
+
+.nav-button:hover .emanata {
+  opacity: 1;
+  animation: nav-spin 6s linear infinite;
+}
+
+@keyframes nav-spin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.visited {
+  opacity: 0.4;
+  cursor: not-allowed;
+  display: none;
+}
+
+.blocked {
+  display: none;
+}
+
+/* Compass positions — relative to card face */
+#up {
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+#down {
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+#left {
+  left: 6%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#right {
+  right: 6%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* =========================
+   Affirmations
+========================= */
+
+#options {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 12px 14px;
+  background: linear-gradient(to top, rgba(15,15,15,0.75) 0%, transparent 100%);
+  pointer-events: auto;
+}
+
+#affirmationTitle {
+  font-size: 15px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  opacity: 0.5;
+}
+
+#affirmationButton1,
+#affirmationButton2,
+.choice-button {
+  font-size: 20px;
+  padding: 10px 14px;
+  background: transparent;
+  color: var(--accent, orange);
+  border: none;
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-style: normal;
+  letter-spacing: 0.02em;
+  transition: opacity 0.2s ease;
+  pointer-events: auto;
+}
+
+#affirmationButton1:hover,
+#affirmationButton2:hover,
+.choice-button:hover {
+  opacity: 0.55;
+  background: transparent;
+}
+
+/* The third choice — earned through the Threshold Object; quieter, italic, apart */
+.choice-button.third {
+  font-size: 16px;
+  font-style: italic;
+  color: #999;
+}
+
+/* =========================
+   Script registers
+========================= */
+
+/* The visitor — the second voice. Orange: the accent register, the register of
+   the player's own agency. It is not external. */
+#embracedPhrases .visitor-line {
+  font-style: italic;
+  color: var(--accent, orange);
+}
+
+/* Words the visitor has kept read as gaps, not errors */
+#embracedPhrases .player-line[data-taken] {
+  letter-spacing: 0.01em;
+}
+
+/* =========================
+   The cursor — pull marks on the card back
+========================= */
+
+.nav-button .pull-mark {
+  margin-left: 4px;
+  line-height: 1;
+  font-style: normal;
+  pointer-events: none;
+}
+
+/* =========================
+   Élan — a live card breathes
+========================= */
+
+#elanLayer {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(80vw, 480px);
+  max-height: 60vh;
+  aspect-ratio: 1 / 1;
+  border-radius: 12px;
+  pointer-events: none;
+  opacity: 0;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(255, 190, 110, 0.32) 0%, rgba(255, 150, 60, 0.10) 38%, transparent 68%);
+  mix-blend-mode: screen;
+  z-index: 3;
+}
+
+#elanLayer.live {
+  animation: elan-breathe 7.5s ease-in-out infinite;
+}
+
+@keyframes elan-breathe {
+  0%   { opacity: 0; }
+  45%  { opacity: 0.38; }
+  60%  { opacity: 0.30; }
+  100% { opacity: 0; }
+}
+
+/* =========================
+   Day end
+========================= */
+
+#dayEndOverlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  text-align: center;
+  pointer-events: none;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  color: #51e516;
+}
+
+#dayEndOverlay .day-end-inner {
+  line-height: 2;
+  pointer-events: auto;
+}
+
+#dayEndOverlay p {
+  margin-bottom: 12px;
+  font-family: 'Sinistre', Georgia, serif;
+  font-size: 1.35em;
+  letter-spacing: 0.03em;
+}
+
+#dayEndOverlay .day-end-stats {
+  margin-top: 22px;
+  line-height: 1.8;
+  font-size: 0.85em;
+  opacity: 0.8;
+}
+
+#dayEndOverlay .day-end-effects-label {
+  margin-top: 10px;
+}
+
+/* =========================
+   Image Layer (if/when present)
+========================= */
+
+.main-img.top {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  z-index: 1;
+  animation: drift 6s ease-in-out infinite alternate;
+}
+
+@keyframes drift {
+  from {
+    transform: rotate(-15deg) scale(0.9);
+  }
+  to {
+    transform: rotate(15deg) scale(1.1);
+  }
+}
+
+/* =========================
+   Feedback
+========================= */
+
+.pulse {
+  animation: pulse 0.4s ease;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+/* =========================
+   Inventory Bar
+========================= */
+
+#inventoryBar {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 16px;
+  padding: 12px 20px;
+  z-index: 200;
+  pointer-events: none;
+  font-family: 'Sinistre', Georgia, serif;
+}
+
+.inventory-slot {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1em;
+}
+
+.inventory-slot.empty {
+  color: #1a3a0a;
+  font-size: 0.7em;
+}
+
+.inventory-slot.held {
+  color: #51e516;
+}
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 10px;
+    line-height: 14px;
+  }
+
+  #contentWrapper {
+    margin-top: 5VH;
+  }
+
+  .nav-button {
+    font-size: 36px;
+  }
+
+  #options {
+    justify-content: center;
+  }
+
+  #embracedPhrases {
+    width: 100%;
+    font-size: 1em;
+  }
+
+  #value2 {
+    font-size: 25px;
+    line-height: 1.2;
+    padding: 15px;
+  }
+
+  .card {
+    max-width: 90vw;
+    max-height: 50vh;
+  }
+
+  #elanLayer {
+    width: min(90vw, 480px);
+    max-height: 50vh;
+  }
+}

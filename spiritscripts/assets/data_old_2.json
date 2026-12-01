@@ -1,0 +1,1502 @@
+[
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "paltry",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "To grasp paltry is to find clarity within."
+            },
+            {
+                "word": "release",
+                "phrase": "Choosing to release paltry helps me grow."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "relaxation",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "I accept relaxation to explore new possibilities."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject relaxation to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "heads",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "Choosing to grasp heads helps me grow."
+            },
+            {
+                "word": "release",
+                "phrase": "Choosing to release heads helps me grow."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "four",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "Choosing to grasp four helps me grow."
+            },
+            {
+                "word": "release",
+                "phrase": "By choosing to release four, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "vigorousness",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "I welcome vigorousness to explore new possibilities."
+            },
+            {
+                "word": "deny",
+                "phrase": "I deny vigorousness to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "ground",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "By choosing to accept ground, I embrace change."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject ground to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "swank",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "Choosing to remember swank helps me grow."
+            },
+            {
+                "word": "forget",
+                "phrase": "I forget swank and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "accessibility",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "Choosing to take accessibility helps me grow."
+            },
+            {
+                "word": "leave",
+                "phrase": "I leave accessibility to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "invention",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "Choosing to grasp invention helps me grow."
+            },
+            {
+                "word": "release",
+                "phrase": "By choosing to release invention, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "animals",
+        "affirmations": [
+            {
+                "word": "question",
+                "phrase": "I question animals, finding meaning in the journey."
+            },
+            {
+                "word": "affirm",
+                "phrase": "By choosing to affirm animals, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "teams",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember teams and discover unexpected paths."
+            },
+            {
+                "word": "forget",
+                "phrase": "I forget teams to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image5.jpg",
+        "phrase": "maliciousness",
+        "affirmations": [
+            {
+                "word": "question",
+                "phrase": "Choosing to question maliciousness helps me grow."
+            },
+            {
+                "word": "affirm",
+                "phrase": "I affirm maliciousness and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "judiciousness",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember judiciousness, finding meaning in the journey."
+            },
+            {
+                "word": "forget",
+                "phrase": "To forget judiciousness is to find clarity within."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "youth",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "To remember youth is to find clarity within."
+            },
+            {
+                "word": "forget",
+                "phrase": "To forget youth is to find clarity within."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "freedom",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "By choosing to accept freedom, I embrace change."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject freedom and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image7.jpg",
+        "phrase": "ritz",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study ritz and discover unexpected paths."
+            },
+            {
+                "word": "discard",
+                "phrase": "Choosing to discard ritz helps me grow."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image7.jpg",
+        "phrase": "taste",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "I accept taste to explore new possibilities."
+            },
+            {
+                "word": "reject",
+                "phrase": "By choosing to reject taste, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "can-do",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "I take can-do and discover unexpected paths."
+            },
+            {
+                "word": "leave",
+                "phrase": "I leave can-do, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "shame",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "To take shame is to find clarity within."
+            },
+            {
+                "word": "leave",
+                "phrase": "I leave shame, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image5.jpg",
+        "phrase": "spectacle",
+        "affirmations": [
+            {
+                "word": "release",
+                "phrase": "I release spectacle, finding meaning in the journey."
+            },
+            {
+                "word": "contain",
+                "phrase": "I contain spectacle and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image5.jpg",
+        "phrase": "stains",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "I accept stains to explore new possibilities."
+            },
+            {
+                "word": "reject",
+                "phrase": "By choosing to reject stains, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "curtains",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "Choosing to welcome curtains helps me grow."
+            },
+            {
+                "word": "deny",
+                "phrase": "I deny curtains and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "arithmetic",
+        "affirmations": [
+            {
+                "word": "release",
+                "phrase": "I release arithmetic and discover unexpected paths."
+            },
+            {
+                "word": "contain",
+                "phrase": "To contain arithmetic is to find clarity within."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "care",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "I welcome care and discover unexpected paths."
+            },
+            {
+                "word": "deny",
+                "phrase": "By choosing to deny care, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "eggnog",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember eggnog and discover unexpected paths."
+            },
+            {
+                "word": "forget",
+                "phrase": "By choosing to forget eggnog, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image5.jpg",
+        "phrase": "beef",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "To discard beef is to find clarity within."
+            },
+            {
+                "word": "retain",
+                "phrase": "I retain beef to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image5.jpg",
+        "phrase": "quickness",
+        "affirmations": [
+            {
+                "word": "release",
+                "phrase": "I release quickness to explore new possibilities."
+            },
+            {
+                "word": "contain",
+                "phrase": "To contain quickness is to find clarity within."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image5.jpg",
+        "phrase": "odd",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "To grasp odd is to find clarity within."
+            },
+            {
+                "word": "release",
+                "phrase": "I release odd, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image7.jpg",
+        "phrase": "knowing",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "To welcome knowing is to find clarity within."
+            },
+            {
+                "word": "deny",
+                "phrase": "I deny knowing and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "toothpaste",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "I welcome toothpaste, finding meaning in the journey."
+            },
+            {
+                "word": "deny",
+                "phrase": "I deny toothpaste, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image5.jpg",
+        "phrase": "coordinates",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "By choosing to discard coordinates, I embrace change."
+            },
+            {
+                "word": "retain",
+                "phrase": "By choosing to retain coordinates, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "dogs",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "By choosing to take dogs, I embrace change."
+            },
+            {
+                "word": "leave",
+                "phrase": "Choosing to leave dogs helps me grow."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "unknowing",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "I grasp unknowing and discover unexpected paths."
+            },
+            {
+                "word": "release",
+                "phrase": "I release unknowing, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image5.jpg",
+        "phrase": "aging",
+        "affirmations": [
+            {
+                "word": "question",
+                "phrase": "I question aging to explore new possibilities."
+            },
+            {
+                "word": "affirm",
+                "phrase": "I affirm aging and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "discovery",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "I discard discovery and discover unexpected paths."
+            },
+            {
+                "word": "retain",
+                "phrase": "I retain discovery, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "chaos",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "Choosing to follow chaos helps me grow."
+            },
+            {
+                "word": "ignore",
+                "phrase": "To ignore chaos is to find clarity within."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "tranquility",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "I discard tranquility, finding meaning in the journey."
+            },
+            {
+                "word": "retain",
+                "phrase": "By choosing to retain tranquility, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "truth",
+        "affirmations": [
+            {
+                "word": "question",
+                "phrase": "I question truth to explore new possibilities."
+            },
+            {
+                "word": "affirm",
+                "phrase": "I affirm truth to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "growth",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "By choosing to follow growth, I embrace change."
+            },
+            {
+                "word": "ignore",
+                "phrase": "By choosing to ignore growth, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "solitude",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "Choosing to grasp solitude helps me grow."
+            },
+            {
+                "word": "release",
+                "phrase": "I release solitude to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image6.jpg",
+        "phrase": "wisdom",
+        "affirmations": [
+            {
+                "word": "release",
+                "phrase": "I release wisdom, finding meaning in the journey."
+            },
+            {
+                "word": "contain",
+                "phrase": "Choosing to contain wisdom helps me grow."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "memory",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "I accept memory to explore new possibilities."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject memory, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image6.jpg",
+        "phrase": "time",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study time and discover unexpected paths."
+            },
+            {
+                "word": "discard",
+                "phrase": "By choosing to discard time, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image7.jpg",
+        "phrase": "hope",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "By choosing to follow hope, I embrace change."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore hope, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "joy",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "Choosing to embrace joy helps me grow."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon joy, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image6.jpg",
+        "phrase": "loss",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "Choosing to discard loss helps me grow."
+            },
+            {
+                "word": "retain",
+                "phrase": "I retain loss, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image7.jpg",
+        "phrase": "light",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "I discard light, finding meaning in the journey."
+            },
+            {
+                "word": "retain",
+                "phrase": "I retain light to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "shadows",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "I accept shadows and discover unexpected paths."
+            },
+            {
+                "word": "reject",
+                "phrase": "By choosing to reject shadows, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "clarity",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "I take clarity, finding meaning in the journey."
+            },
+            {
+                "word": "leave",
+                "phrase": "Choosing to leave clarity helps me grow."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "confusion",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "I accept confusion and discover unexpected paths."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject confusion, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "strength",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study strength to explore new possibilities."
+            },
+            {
+                "word": "discard",
+                "phrase": "Choosing to discard strength helps me grow."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "weakness",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "To follow weakness is to find clarity within."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore weakness and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "balance",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "To accept balance is to find clarity within."
+            },
+            {
+                "word": "reject",
+                "phrase": "By choosing to reject balance, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "imagination",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember imagination and discover unexpected paths."
+            },
+            {
+                "word": "forget",
+                "phrase": "I forget imagination and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "reality",
+        "affirmations": [
+            {
+                "word": "question",
+                "phrase": "I question reality to explore new possibilities."
+            },
+            {
+                "word": "affirm",
+                "phrase": "I affirm reality, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "illusion",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "To study illusion is to find clarity within."
+            },
+            {
+                "word": "discard",
+                "phrase": "I discard illusion to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image6.jpg",
+        "phrase": "dreams",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "Choosing to take dreams helps me grow."
+            },
+            {
+                "word": "leave",
+                "phrase": "Choosing to leave dreams helps me grow."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "nightmares",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember nightmares to explore new possibilities."
+            },
+            {
+                "word": "forget",
+                "phrase": "To forget nightmares is to find clarity within."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "life",
+        "affirmations": [
+            {
+                "word": "question",
+                "phrase": "Choosing to question life helps me grow."
+            },
+            {
+                "word": "affirm",
+                "phrase": "I affirm life, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "death",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "To follow death is to find clarity within."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore death, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "order",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "I discard order to explore new possibilities."
+            },
+            {
+                "word": "retain",
+                "phrase": "By choosing to retain order, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "entropy",
+        "affirmations": [
+            {
+                "word": "question",
+                "phrase": "Choosing to question entropy helps me grow."
+            },
+            {
+                "word": "affirm",
+                "phrase": "I affirm entropy, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image6.jpg",
+        "phrase": "connection",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "I welcome connection and discover unexpected paths."
+            },
+            {
+                "word": "deny",
+                "phrase": "I deny connection and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image6.jpg",
+        "phrase": "distance",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "To accept distance is to find clarity within."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject distance, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "patience",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "By choosing to take patience, I embrace change."
+            },
+            {
+                "word": "leave",
+                "phrase": "I leave patience, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "urgency",
+        "affirmations": [
+            {
+                "word": "release",
+                "phrase": "I release urgency and discover unexpected paths."
+            },
+            {
+                "word": "contain",
+                "phrase": "By choosing to contain urgency, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "energy",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "I follow energy, finding meaning in the journey."
+            },
+            {
+                "word": "ignore",
+                "phrase": "Choosing to ignore energy helps me grow."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "calm",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "Choosing to follow calm helps me grow."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore calm and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "conflict",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "I welcome conflict and discover unexpected paths."
+            },
+            {
+                "word": "deny",
+                "phrase": "I deny conflict, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "harmony",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "Choosing to embrace harmony helps me grow."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon harmony to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "knowledge",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "Choosing to embrace knowledge helps me grow."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon knowledge, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "ignorance",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "I follow ignorance to explore new possibilities."
+            },
+            {
+                "word": "ignore",
+                "phrase": "To ignore ignorance is to find clarity within."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "acceptance",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "Choosing to study acceptance helps me grow."
+            },
+            {
+                "word": "discard",
+                "phrase": "I discard acceptance to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "resistance",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "I take resistance, finding meaning in the journey."
+            },
+            {
+                "word": "leave",
+                "phrase": "Choosing to leave resistance helps me grow."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "creation",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember creation, finding meaning in the journey."
+            },
+            {
+                "word": "forget",
+                "phrase": "Choosing to forget creation helps me grow."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image6.jpg",
+        "phrase": "destruction",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "Choosing to follow destruction helps me grow."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore destruction, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "celebration",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "I grasp celebration and discover unexpected paths."
+            },
+            {
+                "word": "release",
+                "phrase": "I release celebration and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "mourning",
+        "affirmations": [
+            {
+                "word": "question",
+                "phrase": "I question mourning, finding meaning in the journey."
+            },
+            {
+                "word": "affirm",
+                "phrase": "I affirm mourning and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image7.jpg",
+        "phrase": "simplicity",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "I discard simplicity and discover unexpected paths."
+            },
+            {
+                "word": "retain",
+                "phrase": "To retain simplicity is to find clarity within."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "complexity",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "To take complexity is to find clarity within."
+            },
+            {
+                "word": "leave",
+                "phrase": "I leave complexity, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image6.jpg",
+        "phrase": "movement",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "To study movement is to find clarity within."
+            },
+            {
+                "word": "discard",
+                "phrase": "To discard movement is to find clarity within."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "stillness",
+        "affirmations": [
+            {
+                "word": "discard",
+                "phrase": "By choosing to discard stillness, I embrace change."
+            },
+            {
+                "word": "retain",
+                "phrase": "I retain stillness and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "vision",
+        "affirmations": [
+            {
+                "word": "grasp",
+                "phrase": "I grasp vision and discover unexpected paths."
+            },
+            {
+                "word": "release",
+                "phrase": "I release vision and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "blindness",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "I embrace blindness and discover unexpected paths."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon blindness to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "desire",
+        "affirmations": [
+            {
+                "word": "accept",
+                "phrase": "Choosing to accept desire helps me grow."
+            },
+            {
+                "word": "reject",
+                "phrase": "I reject desire, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "indifference",
+        "affirmations": [
+            {
+                "word": "take",
+                "phrase": "I take indifference to explore new possibilities."
+            },
+            {
+                "word": "leave",
+                "phrase": "I leave indifference, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "paltry",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study paltry, finding meaning in the journey."
+            },
+            {
+                "word": "discard",
+                "phrase": "To discard paltry is to find clarity within."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "relaxation",
+        "affirmations": [
+            {
+                "word": "release",
+                "phrase": "By choosing to release relaxation, I embrace change."
+            },
+            {
+                "word": "contain",
+                "phrase": "I contain relaxation and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "heads",
+        "affirmations": [
+            {
+                "word": "welcome",
+                "phrase": "By choosing to welcome heads, I embrace change."
+            },
+            {
+                "word": "deny",
+                "phrase": "Choosing to deny heads helps me grow."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image7.jpg",
+        "phrase": "four",
+        "affirmations": [
+            {
+                "word": "question",
+                "phrase": "I question four to explore new possibilities."
+            },
+            {
+                "word": "affirm",
+                "phrase": "To affirm four is to find clarity within."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "vigorousness",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study vigorousness and discover unexpected paths."
+            },
+            {
+                "word": "discard",
+                "phrase": "By choosing to discard vigorousness, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "ground",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study ground to explore new possibilities."
+            },
+            {
+                "word": "discard",
+                "phrase": "I discard ground, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "swank",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "I follow swank, finding meaning in the journey."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore swank, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image7.jpg",
+        "phrase": "accessibility",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "To follow accessibility is to find clarity within."
+            },
+            {
+                "word": "ignore",
+                "phrase": "I ignore accessibility to explore new possibilities."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "invention",
+        "affirmations": [
+            {
+                "word": "follow",
+                "phrase": "By choosing to follow invention, I embrace change."
+            },
+            {
+                "word": "ignore",
+                "phrase": "By choosing to ignore invention, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image3.jpg",
+        "phrase": "animals",
+        "affirmations": [
+            {
+                "word": "release",
+                "phrase": "I release animals to explore new possibilities."
+            },
+            {
+                "word": "contain",
+                "phrase": "I contain animals, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "teams",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "I embrace teams and discover unexpected paths."
+            },
+            {
+                "word": "abandon",
+                "phrase": "I abandon teams and discover unexpected paths."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback2.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "maliciousness",
+        "affirmations": [
+            {
+                "word": "study",
+                "phrase": "I study maliciousness, finding meaning in the journey."
+            },
+            {
+                "word": "discard",
+                "phrase": "I discard maliciousness, finding meaning in the journey."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback3.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "judiciousness",
+        "affirmations": [
+            {
+                "word": "embrace",
+                "phrase": "To embrace judiciousness is to find clarity within."
+            },
+            {
+                "word": "abandon",
+                "phrase": "By choosing to abandon judiciousness, I embrace change."
+            }
+        ]
+    },
+    {
+        "cardback": "spiritscripts/images/secondary/cardback1.png",
+        "cardfront": "spiritscripts/images/primary/image4.jpg",
+        "phrase": "youth",
+        "affirmations": [
+            {
+                "word": "remember",
+                "phrase": "I remember youth, finding meaning in the journey."
+            },
+            {
+                "word": "forget",
+                "phrase": "By choosing to forget youth, I embrace change."
+            }
+        ]
+    }
+]

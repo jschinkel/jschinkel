@@ -1,0 +1,936 @@
+[
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "paltry",
+    "affirmationChoiceA": "remains",
+    "affirmationPhraseA": "What remains is paltry. I move through the counting of what is left, find it insufficient, and continue anyway. The insufficiency is part of what I carry. I don't know when I started carrying it.",
+    "affirmationChoiceB": "passes",
+    "affirmationPhraseB": "What seems paltry surfaces and recedes. Not everything small is asking to be held. Some of it is just passing through, as I am passing through. I notice I do not stop for all of it.",
+    "effects": "Warning"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "rest",
+    "affirmationChoiceA": "comes",
+    "affirmationPhraseA": "Rest comes. Not because it was earned or reached or completed toward. Something in the territory offers it without explanation. I receive it without fully understanding why it was given, or whether I am the right recipient.",
+    "affirmationChoiceB": "recedes",
+    "affirmationPhraseB": "Rest recedes before it is finished. The haunting does not wait for readiness. I am pulled back into motion before the stillness has said everything it had to say. I was not the one who decided to go."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the coin",
+    "affirmationChoiceA": "lands",
+    "affirmationPhraseA": "The coin lands. One side faces up. I did not throw it, exactly, or I do not remember throwing it. What matters is what faces up now, and what I am supposed to do with that, which is not yet clear.",
+    "affirmationChoiceB": "turns",
+    "affirmationPhraseB": "The coin keeps turning. There is no landing. I keep looking for the side that will settle the question, and the question keeps not settling. I wonder if I am the question."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "the count",
+    "affirmationChoiceA": "begins",
+    "affirmationPhraseA": "The count begins. I need to number what I have passed through, how many times this has happened, what the pattern adds up to. The territory does not offer this information freely. I take it anyway, knowing the sum will not hold.",
+    "affirmationChoiceB": "loses itself",
+    "affirmationPhraseB": "The count loses itself. What was being tallied slips. I reach the end of a number and cannot remember what I was counting, only that the counting felt necessary. Something is still being counted, somewhere."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the body",
+    "affirmationChoiceA": "insists",
+    "affirmationPhraseA": "The body insists. I am moving and the body surfaces into that movement, with its requirements, its limits, its particular knowledge of how long this has been going on. I did not consult it. It came anyway.",
+    "affirmationChoiceB": "continues",
+    "affirmationPhraseB": "The body continues past where deciding stopped. Something carries me forward that is not will and not choice. The body knows how to keep going even when I do not. I am grateful and I am afraid of this."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "earth",
+    "affirmationChoiceA": "holds",
+    "affirmationPhraseA": "The earth holds. I find myself standing on something that was here before this journey began and will be here after it ends. This is not comfort. It is just what is true. I am temporary on top of what is not.",
+    "affirmationChoiceB": "shifts",
+    "affirmationPhraseB": "The earth shifts without announcing itself. What was reliable was reliable until it wasn't. I did not feel it move; I only feel that I am no longer where I was. The territory changes what it offers without asking.",
+    "effects": "Static, Hexieity"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "adornment",
+    "affirmationChoiceA": "layers",
+    "affirmationPhraseA": "Something layers over me as I move through the territory. I did not choose all of it. What is visible from outside is not what was intended. The inside stays the same, or I think it does. I am less certain of this the longer I go.",
+    "affirmationChoiceB": "falls away",
+    "affirmationPhraseB": "What was placed on the surface to signal something no longer holds. I move without it, lighter, less legible. I am not sure whether I left it here or whether it left me. The territory has taken things before without asking."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the door",
+    "affirmationChoiceA": "opens",
+    "affirmationPhraseA": "The door opens, or gives way, which is not the same thing. I pass through into something I was not in before. What changed is not me but the territory's willingness to receive passage. I did not know it was a door until it moved.",
+    "affirmationChoiceB": "holds",
+    "affirmationPhraseB": "The door holds. I am on this side of it. Something has decided, or nothing has decided, which amounts to the same thing from here. I do not know what is on the other side. I know I have been here before."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "making",
+    "affirmationChoiceA": "happens",
+    "affirmationPhraseA": "Making happens through me without a clear origin. Something comes out that was not there before. Whether it was intended or summoned or simply arrived is not a question I can answer cleanly. I am not sure I made it.",
+    "affirmationChoiceB": "stops",
+    "affirmationPhraseB": "Making stalls. Something that was moving through fails to surface. The material is present but the passage from interior to exterior has closed for now, for reasons I have not been given. I wait without knowing if waiting is what is required."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "animals",
+    "affirmationChoiceA": "appear",
+    "affirmationPhraseA": "Animals appear in the territory I am moving through, or have been there and I am only now noticing. They do not adjust for my passage. They are doing what they were doing before I arrived. This is instructive, though I am not sure what it instructs.",
+    "affirmationChoiceB": "are felt",
+    "affirmationPhraseB": "Animals register in the body before I see them. Something responds before recognition arrives. This is also a kind of knowing, older than the script. I follow the body's response toward what is not yet visible.",
+    "effects": "Entrance"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the others",
+    "affirmationChoiceA": "have been here",
+    "affirmationPhraseA": "The others have been here. I can read the evidence of prior passage, marks I did not make, residue I cannot date. Something moved through this space and what it left is still here. It is still operating. I am moving through its aftermath.",
+    "affirmationChoiceB": "are felt",
+    "affirmationPhraseB": "The others surface as a pressure, a sense of not being the first or the only. The haunting has layers of authorship. Not all of them belong to this journey. I am inside someone else's haunting without knowing whose it is."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image5.jpg",
+    "phrase": "harm",
+    "affirmationChoiceA": "surfaces",
+    "affirmationPhraseA": "Harm surfaces without announcing its intention. I pass through something that damages and cannot always determine whether the damage was deliberate, or whether deliberateness is even the right question. I am different after. I do not know exactly how.",
+    "affirmationChoiceB": "is recognised",
+    "affirmationPhraseB": "I hold the word for what happened here, even if the word does not explain it. Naming is not resolution. It is just the mark I leave to say: something happened here, and it was this. The mark stays. I continue."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "hesitation",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "Hesitation holds me at a threshold. Something asks for a response and I find myself standing at the edge of it, not ready, not certain, not yet moved to move. I do not know if this is wisdom or its opposite.",
+    "affirmationChoiceB": "passes",
+    "affirmationPhraseB": "Hesitation clears without my having resolved what produced it. The territory does not wait for readiness. I am carried past the threshold before I have finished standing at it. Something else decided the timing."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "before",
+    "affirmationChoiceA": "surfaces",
+    "affirmationPhraseA": "Before surfaces while I move. What happened before this journey, before this version of me, before the script began accumulating, presses through into now. I am briefly two times at once. I do not know which one is moving.",
+    "affirmationChoiceB": "recedes",
+    "affirmationPhraseB": "Before holds its distance in this part of the territory. What was carried in from before is present but not legible here. Something requires a different kind of attention from me. The before waits at the edge of what I can see."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "threshold",
+    "affirmationChoiceA": "is crossed",
+    "affirmationPhraseA": "The threshold is crossed. I am now in the space I was not in before. The crossing did not feel like a decision; it felt like being moved. What it means to be on this side is not yet clear. I look back and cannot see the line I passed.",
+    "affirmationChoiceB": "holds",
+    "affirmationPhraseB": "The threshold waits. I am at an edge and the edge has no instructions. Something is neither open nor closed. I am held here for now, in the space between, which turns out to be its own kind of space.",
+    "effects": "Vestige"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image7.jpg",
+    "phrase": "glitter",
+    "affirmationChoiceA": "catches",
+    "affirmationPhraseA": "Something excessive and bright on the surface of the territory catches in me before meaning arrives. The signal is not the thing. The brightness is doing something, and not all of it is honest. I am drawn to it anyway. This is also information.",
+    "affirmationChoiceB": "settles",
+    "affirmationPhraseB": "After the brightness passes, the surface remains without the signal. Something was being communicated that no longer needs to be. The territory reveals itself more plainly in the absence of it. I find I prefer this."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image7.jpg",
+    "phrase": "appetite",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "Appetite moves through me without asking. The wanting is not decided on; it surfaces, insists, orientates the passage. I read the territory through what I find myself wanting from it. I did not choose the wanting.",
+    "affirmationChoiceB": "recedes",
+    "affirmationPhraseB": "Appetite withdraws and I move through the territory without the guidance of wanting. This is its own disorientation. The territory looks different when there is nothing in me pulling toward it. I notice I trusted the wanting more than I knew."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "effort",
+    "affirmationChoiceA": "is made",
+    "affirmationPhraseA": "Effort is made. The territory asks something and something is spent in responding. Whether it was the right expenditure, whether it changed what it was meant to change, is not yet known. I spent it anyway. This is what I do.",
+    "affirmationChoiceB": "runs out",
+    "affirmationPhraseB": "Effort stalls. I reach the edge of what can be spent and find the territory unchanged by what was given to it. The spending continues anyway, because stopping is also a kind of action and I am not ready to take it.",
+    "effects": "Static"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the mark",
+    "affirmationChoiceA": "remains",
+    "affirmationPhraseA": "The mark remains after the territory has moved on. Something was left here by a previous encounter, visible or not visible, that inflects what comes after. I carry it forward without deciding to. I became a carrier before I noticed.",
+    "affirmationChoiceB": "spreads",
+    "affirmationPhraseB": "The mark deepens. What was on the surface has moved further in. The territory did not cause this, exactly. But the territory is where it happened. I was here when it happened. I am still here.",
+    "effects": "Impression, Static"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image5.jpg",
+    "phrase": "witness",
+    "affirmationChoiceA": "is held",
+    "affirmationPhraseA": "Something has been seen and cannot be unseen. I am now someone who has seen this, which is a different person from the one who had not. I did not ask to be this person. The territory made me this person by being what it is.",
+    "affirmationChoiceB": "passes",
+    "affirmationPhraseB": "Witness disperses before the seeing is finished. The territory moves faster than attention. Something was here that I almost held, and did not. I am left with the shape of what I missed.",
+    "effects": "Warning"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image5.jpg",
+    "phrase": "stains",
+    "affirmationChoiceA": "surface",
+    "affirmationPhraseA": "Stains surface in the territory. I read them as evidence of prior event, prior presence, prior loss. Something happened here and left this. The stain is not the event. It is what the event could not take with it when it left.",
+    "affirmationChoiceB": "are carried",
+    "affirmationPhraseB": "Stains move with me out of the territory and into the next space. What was encountered has marked the passage. I am now part of the evidence trail of this territory. Someone else will read me the way I read the stains."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "curtains",
+    "affirmationChoiceA": "close",
+    "affirmationPhraseA": "The curtains fall in the territory, or fall in me, which is the same motion from different sides. What was visible is no longer visible. The performance has ended. The private continues behind the drawn cloth, doing what it does.",
+    "affirmationChoiceB": "open",
+    "affirmationPhraseB": "The curtains part. I see into something that had been held back. What is on the other side was always there, behind the cloth, waiting to be available to the right kind of attention. I do not know yet if I am that kind of attention."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "arithmetic",
+    "affirmationChoiceA": "starts",
+    "affirmationPhraseA": "Arithmetic begins again. I need to count, to add, to reconcile. The numbers will not balance but the counting continues. The territory does not care about the sum. The sum is something I need. I am not sure why. I count anyway.",
+    "affirmationChoiceB": "breaks down",
+    "affirmationPhraseB": "Arithmetic fails. I reach a number I cannot hold and the whole tally disperses. Not everything that happened here can be quantified, and this is one of those things. I am left with the residue of the counting, which is not nothing.",
+    "effects": "Static"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "tending",
+    "affirmationChoiceA": "continues",
+    "affirmationPhraseA": "Tending goes on through the territory. Something requires ongoing attention and I provide it, not because I was asked, not because it will be reciprocated, but because this is what tending is. I am not always sure what I am tending.",
+    "affirmationChoiceB": "is withheld",
+    "affirmationPhraseB": "Tending pauses. The territory has been asking more than what is available. Something is withheld, not in refusal but in the simple fact of having nothing left to give right now. I keep moving. The tending will resume when it can.",
+    "effects": "Entrance"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the seasonal",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "The seasonal returns. Something that only means something because it disappears and comes back. The meaning is in the recurrence, in the gap, in the fact that it was absent and now is not. I was changed by the absence. I am changed again by the return.",
+    "affirmationChoiceB": "passes",
+    "affirmationPhraseB": "The seasonal closes. I am now on the other side of it. What mattered because of its rarity is past and will matter again only when the absence has had time to rebuild the meaning. I wait on the far side without knowing how long the gap will be."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image5.jpg",
+    "phrase": "the grievance",
+    "affirmationChoiceA": "surfaces",
+    "affirmationPhraseA": "The grievance surfaces while passing through a part of the territory that did not cause it. Something carried in from before this journey reasserts itself here. The territory is just where it happened to arrive. I am just where I happened to be.",
+    "affirmationChoiceB": "is set down",
+    "affirmationPhraseB": "The grievance is left in the territory. Not resolved, not forgiven, just no longer being carried in this moment. It may be here when I pass through again. That is a question for later, for whoever I am then.",
+    "effects": "Vestige, Hexieity"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image5.jpg",
+    "phrase": "haste",
+    "affirmationChoiceA": "moves through",
+    "affirmationPhraseA": "Haste moves through me in the territory. Something is pressing that did not originate here; a speed borrowed from elsewhere, a deadline that belongs to another part of my life. I am carrying someone else's urgency through a space that did not ask for it.",
+    "affirmationChoiceB": "passes",
+    "affirmationPhraseB": "Haste clears. I slow in the territory without deciding to slow. Something in the passage releases the borrowed urgency. What is here now is only the territory, moving at its own speed. I move at its speed instead.",
+    "effects": "Vestige"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image5.jpg",
+    "phrase": "the remainder",
+    "affirmationChoiceA": "persists",
+    "affirmationPhraseA": "The remainder persists after the pattern has been accounted for. Something did not divide evenly. Something is left over that the structure of the territory did not absorb. I hold it without knowing what to do with it. It stays in my hands.",
+    "affirmationChoiceB": "is lost",
+    "affirmationPhraseB": "The remainder disperses and I move through the territory without it. What was left over is no longer available. Something is now missing that was there before. I cannot tell if I discarded it or if the territory took it."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image7.jpg",
+    "phrase": "recognition",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "Recognition arrives while moving through the territory. Something is known here that has been known before, in a different form, under a different name. The territory confirms something without explaining how it knows I would recognize it.",
+    "affirmationChoiceB": "fails",
+    "affirmationPhraseB": "Recognition fails. I stand in a part of the territory that should be familiar and is not. Something that was known has become strange. This may be the territory shifting. It may be me."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the daily",
+    "affirmationChoiceA": "continues",
+    "affirmationPhraseA": "The daily continues through the territory. What must be done again and again, without reward, without variation, without meaning beyond the fact of its continuation. This is also a form of being present. I have been present for a very long time.",
+    "affirmationChoiceB": "is interrupted",
+    "affirmationPhraseB": "The daily breaks. The territory has changed what can be maintained. The ritual that held me in ordinary time has been suspended, and I am now in a different kind of time, which has different requirements. I have not been told what they are."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image5.jpg",
+    "phrase": "the map",
+    "affirmationChoiceA": "holds",
+    "affirmationPhraseA": "The map holds. What was marked before this journey, passed on from prior presences, guessed at from a distance: it seems to match the territory here. I follow it knowing this is provisional, knowing maps are records of a time that may have already passed.",
+    "affirmationChoiceB": "fails",
+    "affirmationPhraseB": "The map fails. The territory I am in does not match what I was carrying. Something is either wrong with the map or wrong with my reading of it, or the territory has changed since the map was made. All three feel likely.",
+    "effects": "Hexieity"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "dogs",
+    "affirmationChoiceA": "are present",
+    "affirmationPhraseA": "Dogs arrive in the territory or have been here and I am only now registering them. They are doing what they were doing before I appeared. They do not adjust. I adjust, briefly, to accommodate their indifference. This seems right.",
+    "affirmationChoiceB": "know something",
+    "affirmationPhraseB": "Dogs sense something in this part of the territory before I do. Their attention shifts toward what has not yet surfaced into my perception. I follow their attention and find nothing, and then something. The something was always there.",
+    "effects": "Hexieity"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "the gap",
+    "affirmationChoiceA": "opens",
+    "affirmationPhraseA": "The gap opens between what is known and what is. The territory holds something on the other side of it. I am in the gap now, which is a place, not an absence. Being here changes what is legible. I did not know there was a here here.",
+    "affirmationChoiceB": "is crossed",
+    "affirmationPhraseB": "The gap closes slightly. What was not known is now partially known, not because I reached for it but because the territory let something across. The gap remains. It is just a different width now. I am still in it."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image5.jpg",
+    "phrase": "accumulation",
+    "affirmationChoiceA": "continues",
+    "affirmationPhraseA": "Accumulation continues through the territory. What has been encountered adds to what was encountered before, without being asked, without being organised. The script is also this. The script is accumulation made temporarily legible, before it resumes.",
+    "affirmationChoiceB": "becomes visible",
+    "affirmationPhraseB": "Accumulation becomes visible in this part of the territory. I can see what has been building: the weight of prior passage, the density of what has been encountered and carried. Seeing it does not reduce it. I carry it with new awareness."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "the find",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "The find surfaces in the territory. I did not seek this specifically; it was here, waiting to be available to the right kind of passage. What is found was already here. The finding is just the moment of contact. I was the right kind of passage, this time.",
+    "affirmationChoiceB": "is missed",
+    "affirmationPhraseB": "The find passes through the territory without being registered by me. Something was here that I moved through without encountering. Whether it will be here on a later passage is a question the territory has not answered. I may never know what I missed.",
+    "effects": "Entrance"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "chaos",
+    "affirmationChoiceA": "moves through",
+    "affirmationPhraseA": "Chaos moves through the territory and through me simultaneously. Something breaks open that had been held together by habit or by prior structure. Not all of what breaks was worth keeping. The breaking is also a kind of information. I am part of the information.",
+    "affirmationChoiceB": "settles",
+    "affirmationPhraseB": "Chaos settles into a temporary pattern around me. What was disorder is not order; it is just disorder at rest. I know this will not hold. Knowing this does not change what is possible right now. I move through the temporary arrangement."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "reprieve",
+    "affirmationChoiceA": "is given",
+    "affirmationPhraseA": "A reprieve is given. I did not earn it or reach it. The territory offered it for reasons that are not mine to understand. The haunting pauses. I receive the pause without fully trusting it, which is the only honest way to receive it.",
+    "affirmationChoiceB": "ends",
+    "affirmationPhraseB": "The reprieve ends. I knew it was temporary; this is what a reprieve is. The territory resumes. The pause is over. I continue, carrying both the haunting and the memory of when it stopped, which is also a kind of haunting."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the record",
+    "affirmationChoiceA": "accumulates",
+    "affirmationPhraseA": "The record builds, assembling itself from what has been encountered, chosen, moved through. It is not a summary. It is the haunting made temporarily legible. Reading it back is different from writing it. I do not always recognize myself in it.",
+    "affirmationChoiceB": "breaks off",
+    "affirmationPhraseB": "The record breaks off. I do not close it; I simply stop being able to keep it. This is how records end: not with completion but with the ceasing of the capacity to continue. The territory goes on. I go on, without the record."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "passage",
+    "affirmationChoiceA": "continues",
+    "affirmationPhraseA": "Passage continues through the territory. Something is moving; I am moving; the territory is being moved through. Whether I am changed by this passage is a question for after, or for whoever reads the record, who may know me better than I do.",
+    "affirmationChoiceB": "is marked",
+    "affirmationPhraseB": "Passage leaves a trace in the territory. I was here. What passes through a space is not neutral; it charges what it passes through, even in leaving, even in having been present only briefly. I am part of what the territory holds now."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "solitude",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "Solitude settles around me in the territory. The aloneness is not absence; it is the particular company of what has accumulated, unmediated by other presences. The territory holds this without comment. I am not entirely alone in the solitude.",
+    "affirmationChoiceB": "breaks",
+    "affirmationPhraseB": "Solitude breaks. Something enters my space, or I enter something else's space, and the aloneness that had been present disperses. I was alone and now I am not. I do not know yet if this is welcome or if the territory decided for me.",
+    "effects": "Warning"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image6.jpg",
+    "phrase": "inheritance",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "Inheritance surfaces through the territory. What was accumulated by prior presences and left in the space: it arrives not as gift but as weight, not as chosen but as given. I carry it forward. I did not choose the terms of the carrying.",
+    "affirmationChoiceB": "is refused",
+    "affirmationPhraseB": "Inheritance does not land in this part of the territory. What was left here by prior presences does not take. I pass through without being charged by it, or I am not yet sensitive enough to receive what is being offered. I may return. It may wait."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "memory",
+    "affirmationChoiceA": "surfaces",
+    "affirmationPhraseA": "Memory surfaces in the territory without being summoned. What was elsewhere is suddenly here, pressing in from a direction that is not spatial. I did not reach for this. It arrived as things arrive in haunted spaces: without announcement.",
+    "affirmationChoiceB": "is wrong",
+    "affirmationPhraseB": "Memory shifts in the territory. What was known to have happened is now held differently. I cannot tell if the territory changed the memory or if the memory was always this, seen from a different angle. I was so certain."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image6.jpg",
+    "phrase": "time",
+    "affirmationChoiceA": "moves differently",
+    "affirmationPhraseA": "Time moves differently in this part of the territory. I notice I have been here for longer than expected, or less. The ordinary measure has failed. The territory has its own temporality and I am inside it now, which changes what counts.",
+    "affirmationChoiceB": "accumulates",
+    "affirmationPhraseB": "Time layers through the territory. Earlier days press through into the present. What was encountered before inflects what is encountered now. I am not only moving through space. I am moving through what I have already been."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image7.jpg",
+    "phrase": "want",
+    "affirmationChoiceA": "surfaces",
+    "affirmationPhraseA": "Want surfaces without negotiation. Something in the territory has produced a pull, a direction, a pressure toward. I did not decide to want this. I find myself already wanting, already oriented. The wanting is ahead of me.",
+    "affirmationChoiceB": "goes unanswered",
+    "affirmationPhraseB": "Want stays unanswered. The territory does not offer what has surfaced as wanting. I move through with the want still present, carrying it into the next space, where it will either be answered or not. The wanting does not diminish from being ignored."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "joy",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "Joy breaks through in the territory without being asked for or earned. It arrives in the way that things arrive in haunted spaces: without explanation, in excess of what the situation seems to warrant. I receive it. I do not ask where it came from.",
+    "affirmationChoiceB": "is let go",
+    "affirmationPhraseB": "I do not try to keep what arrived unbidden. Trying to keep joy is a different thing from having it. The territory gave it. The territory will take it back. I was present for the interval. The interval was real."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image6.jpg",
+    "phrase": "loss",
+    "affirmationChoiceA": "is carried",
+    "affirmationPhraseA": "Loss is carried through the territory. It was here before this part of the journey and will be here after. What is gone does not become present again by being held in the script. But the holding is what the script does. I hold it. I keep moving.",
+    "affirmationChoiceB": "recedes",
+    "affirmationPhraseB": "Loss goes quiet in this part of the territory. It is still present but not pressing. I move through the space with it in the background, available, not urgent. This is not the end of the loss. It is the loss between encounters."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image7.jpg",
+    "phrase": "light",
+    "affirmationChoiceA": "enters",
+    "affirmationPhraseA": "Light enters the territory and I am altered by it. What was not visible is now visible. Whether I was ready to see what the light reveals is a question the light did not ask before arriving. I was not ready. I see it anyway.",
+    "affirmationChoiceB": "fails",
+    "affirmationPhraseB": "Light recedes and I move in a different kind of seeing. What was illuminated returns to its unlit state. Something is known to be there even when it cannot be seen. I carry the knowledge of what was there into the dark.",
+    "effects": "Warning, Vestige"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "shadows",
+    "affirmationChoiceA": "are read",
+    "affirmationPhraseA": "I follow shadows through the territory. Where shadow falls, something is casting it. I read the shape of what is present by the shape of what it withholds from the light. I notice I am also casting shadows. I am also withholding.",
+    "affirmationChoiceB": "move",
+    "affirmationPhraseB": "Shadows shift as I move through the territory. What was cast in one direction is cast in another. The territory receives my shadow along with everything else I leave here. I am marking what I did not intend to mark."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the visible",
+    "affirmationChoiceA": "surfaces",
+    "affirmationPhraseA": "The visible surfaces: what I can now perceive that was not perceptible before. Perception is a function of what has been endured and accumulated. Seeing more is not announced. It becomes available at a certain depth. I notice I am seeing differently.",
+    "affirmationChoiceB": "recedes",
+    "affirmationPhraseB": "The visible recedes in this part of the territory. What had surfaced into clarity goes back. I am not less than I was; I am in a part of the territory that is not yet ready to be seen clearly, or that cannot be seen from where I am."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "misrecognition",
+    "affirmationChoiceA": "holds",
+    "affirmationPhraseA": "Misrecognition operates through this part of the territory. Something is seen as one thing and is another, or is both, or the distinction is not yet available. The uncertainty is not a failure of perception. It is what perception does here. I am the uncertainty.",
+    "affirmationChoiceB": "clears",
+    "affirmationPhraseB": "Misrecognition clears, partially. I see what is here with less distortion, or with different distortion. What the territory is doing and what I am doing to the territory begin to separate, slightly, provisionally. I hold this loosely."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "endurance",
+    "affirmationChoiceA": "continues",
+    "affirmationPhraseA": "Endurance holds through the territory. This is not strength in the sense of force; it is the simpler thing of continuing when the territory has not changed and I have not changed and yet I continue. Something in me knows how to continue.",
+    "affirmationChoiceB": "is tested",
+    "affirmationPhraseB": "Endurance reaches its edge in the territory. I am at the limit of what can be continued, not through failure but through the territory simply asking more than has been given. What happens at the edge of endurance is what the script records.",
+    "effects": "Static"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "undoing",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "Undoing moves through me in the territory. Something that was held together is no longer held together. This is not catastrophe. It is the territory doing what territories do to what passes through them long enough. I have been here long enough.",
+    "affirmationChoiceB": "is received",
+    "affirmationPhraseB": "Undoing is received. I do not resist what the territory is taking apart. Something in the passage requires the loosening of what was held. I let the territory do what it is doing. I notice I am lighter, though I did not want to be.",
+    "effects": "Impression"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "weight",
+    "affirmationChoiceA": "is felt",
+    "affirmationPhraseA": "Weight registers: what has been accumulated, what has been carried, what the territory has added to what was already being carried. I do not put it down. I have not been offered a place to put it down. I wonder if such a place exists.",
+    "affirmationChoiceB": "shifts",
+    "affirmationPhraseB": "Weight shifts through the territory. What was heavy in one direction settles differently. Not lighter; differently arranged. I move through the territory with the same weight held in a new configuration. The weight is the same. I am different."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "conjuring",
+    "affirmationChoiceA": "happens",
+    "affirmationPhraseA": "Conjuring happens through me in the territory. Something is called that was not present. Whether it is the territory responding or me exceeding myself or the script assembling something it was not explicitly given is not determinate. Something came.",
+    "affirmationChoiceB": "fails",
+    "affirmationPhraseB": "Conjuring fails. I reach for what is not present and the territory does not produce it. What was called does not come. I continue through the territory without what I tried to summon, carrying the shape of the absence."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "the actual",
+    "affirmationChoiceA": "presses in",
+    "affirmationPhraseA": "The actual presses in through the territory. What is undeniably here, regardless of what was expected or feared or carried in from before. The territory is actual. I am actual. This is what we share. I have been avoiding it.",
+    "affirmationChoiceB": "is resisted",
+    "affirmationPhraseB": "The actual is held off for as long as is possible in this part of the territory. What is true about what has happened here, what is happening, is not yet received. The holding off will end. The territory is patient. I am not.",
+    "effects": "Static, Warning"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the veil",
+    "affirmationChoiceA": "is seen through",
+    "affirmationPhraseA": "The veil thins in the territory. I see through it to something on the other side that was always there. Whether the thinning is a gift from the territory or a function of accumulated passage, or both, is not mine to know. I see through it regardless.",
+    "affirmationChoiceB": "holds",
+    "affirmationPhraseB": "The veil holds in this part of the territory. I cannot see through it here. What is on the other side continues regardless. I move through the obscured space, knowing it is obscured, knowing this is not the whole of what is here."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image6.jpg",
+    "phrase": "dreams",
+    "affirmationChoiceA": "surface",
+    "affirmationPhraseA": "Dreams surface through the territory as a different kind of speech: the language the interior uses when the script is not being kept, when something other than the waking me is doing the composing. I am not always the author.",
+    "affirmationChoiceB": "are carried",
+    "affirmationPhraseB": "Dreams come through the territory into my waking passage. The boundary between what was dreamed and what was encountered has shifted. I am reading the territory and reading something else simultaneously. I cannot always tell which is which.",
+    "effects": "Warning"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "nightmares",
+    "affirmationChoiceA": "arrive",
+    "affirmationPhraseA": "Nightmares surface as information that did not want to be received while waking. The territory made the same conditions as the interior did, and something got through. I hold what arrived without yet knowing what to do with it.",
+    "affirmationChoiceB": "are recognised",
+    "affirmationPhraseB": "I hold the word for what has been moving through me under cover. Naming does not dissolve the nightmare. It marks the territory as a place where this kind of thing surfaces. I was the surface. I leave the mark."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "the living",
+    "affirmationChoiceA": "continues",
+    "affirmationPhraseA": "The living continues through the territory. What it means to be here, to be moving through, to be accumulating and leaving traces: this is what the living is, from inside it. The script is the living made temporarily legible. I am temporarily legible.",
+    "affirmationChoiceB": "is felt",
+    "affirmationPhraseB": "The living surfaces as a pressure, an insistence. Something in the territory reminds me of my own aliveness: particular, limited, moving through a space I did not make toward an ending I did not choose. I am reminded and I continue.",
+    "effects": "Entrance"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "death",
+    "affirmationChoiceA": "is present",
+    "affirmationPhraseA": "Death is present in the territory. Not as event but as condition. I am a future ghost, practicing. Moving through a space that will outlast me, leaving traces for people I will never meet. This is what the territory knows about what is here.",
+    "affirmationChoiceB": "is carried",
+    "affirmationPhraseB": "Death moves with me through the territory as a clarifying presence. Finitude is a lens. I can see what is important from inside the awareness that this is also temporary. The territory will outlast me. I move through it anyway.",
+    "effects": "Impression, Warning, Static"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "structure",
+    "affirmationChoiceA": "holds",
+    "affirmationPhraseA": "Structure holds in the territory. I move through what was organised before I arrived, by forces I did not choose, into patterns I did not make. Some of the structure is useful. Some of it is prison. I cannot always tell which is which from inside it.",
+    "affirmationChoiceB": "breaks",
+    "affirmationPhraseB": "Structure fails in this part of the territory. What organised the space is no longer organising it. I move through what is left without the guidance of prior arrangement. The territory without its structure is a different kind of territory. I am different in it."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "entropy",
+    "affirmationChoiceA": "continues",
+    "affirmationPhraseA": "Entropy advances through the territory regardless of what I do in it. Things come apart. This is not failure. This is the direction the territory moves when it is not being held together. I am not obligated to prevent it. I notice I have been trying.",
+    "affirmationChoiceB": "is met",
+    "affirmationPhraseB": "Entropy is received. I stop holding together what wants to come apart. Something has been maintained at a cost I have not been acknowledging. Setting it down is not the same as losing it. It was already going. I was just the last to know."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image6.jpg",
+    "phrase": "contact",
+    "affirmationChoiceA": "is made",
+    "affirmationPhraseA": "Contact arrives between me and something I have been moving near. What is touched and what does the touching: in the territory, this distinction is not always clear. Something registered. Something was registered by. I was both, or neither.",
+    "affirmationChoiceB": "breaks",
+    "affirmationPhraseB": "Contact breaks. What I was in contact with is separated from me in the territory. The separation did not require a decision. It happened as movement happens, as passage happens: the territory changed and the contact changed with it."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image6.jpg",
+    "phrase": "distance",
+    "affirmationChoiceA": "is felt",
+    "affirmationPhraseA": "Distance opens between me and something I have been near. The space between is not neutral. The territory between two things holds what passed between them, what did not pass, what was never said. I can feel the shape of what was never said.",
+    "affirmationChoiceB": "closes",
+    "affirmationPhraseB": "Distance closes in the territory. I am nearer to something than I was. Whether this is the territory moving or me moving or both is not a question that has an answer from inside the movement. I am nearer. That is what I know.",
+    "effects": "Impression, Hexieity"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "waiting",
+    "affirmationChoiceA": "continues",
+    "affirmationPhraseA": "Waiting holds in the territory. Something has not arrived. The territory has produced a space that requires me to remain present without acting. I am in the waiting, not deciding to wait. I have been waiting for longer than I intended.",
+    "affirmationChoiceB": "ends",
+    "affirmationPhraseB": "Waiting ends without what was waited for having arrived. The territory moves me on. What was expected either did not come or came in a form that was not recognised. I continue into the next part of the territory, carrying the shape of the expectation."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "urgency",
+    "affirmationChoiceA": "moves through",
+    "affirmationPhraseA": "Urgency moves through me in the territory. Something presses that did not originate here and does not belong to this part of the journey. The territory is receiving a speed that was produced elsewhere. I am the vehicle. I did not agree to this.",
+    "affirmationChoiceB": "recedes",
+    "affirmationPhraseB": "Urgency recedes in the territory. I slow into the pace of what is actually here. What was pressing is still there but further away, belonging to a part of my life that is not this passage. The territory has its own pace. I move at its pace."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "charge",
+    "affirmationChoiceA": "builds",
+    "affirmationPhraseA": "Charge builds in the territory through accumulated passage. Something the space has been holding, building in the walls and the ground and the cells that have been marked by prior presence. I am also charged by it. I am part of what is building.",
+    "affirmationChoiceB": "discharges",
+    "affirmationPhraseB": "Charge releases in the territory. What has been building discharges through me or through the space itself. The territory is different after. I am different after. Something that was held is no longer being held. I do not know yet what that changes."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "the quiet",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "The quiet descends into the territory around me. What was present as noise or pressure recedes. I cannot tell yet if this is mercy or if the territory is preparing something. I receive the quiet without that answer. The not-knowing is also part of the quiet.",
+    "affirmationChoiceB": "is broken",
+    "affirmationPhraseB": "The quiet ends. Something enters the territory that the quiet was the absence of. I was in the interval between occurrences and the interval has closed. The territory is again doing what it does. I was in the pause. The pause is over."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "friction",
+    "affirmationChoiceA": "is felt",
+    "affirmationPhraseA": "Friction surfaces between what I carry and what the territory holds. Something resists. The resistance is information. What does not move easily here is something about what is actually here. I am also something about what is actually here.",
+    "affirmationChoiceB": "generates heat",
+    "affirmationPhraseB": "Friction intensifies in the territory. What was rubbing is now burning. I am being changed by the resistance; the territory may also be changed. The heat produced is real even if what produced it was not intended by either of us."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "accord",
+    "affirmationChoiceA": "is reached",
+    "affirmationPhraseA": "Accord arrives between me and what I have been in friction with. Not resolution; the underlying difference has not been dissolved. But a temporary alignment in which the passage can continue without active resistance. I receive it as what it is.",
+    "affirmationChoiceB": "is provisional",
+    "affirmationPhraseB": "Accord holds briefly in the territory. This is not the end of what produced the friction. It is a pause within it: the haunting not resolved, only deferred. I receive the pause. The haunting will resume. This is what a pause is."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "the known",
+    "affirmationChoiceA": "shifts",
+    "affirmationPhraseA": "The known shifts through the territory. What was certain is held less certainly. The territory has introduced something that does not fit inside the known cleanly. The known expands to hold it, or the known reorganises around it. I reorganise with it.",
+    "affirmationChoiceB": "remains",
+    "affirmationPhraseB": "The known remains through this part of the territory. What has been understood is not challenged here. I move through with what I know intact, which is its own kind of encounter with a territory that does not always allow this. I notice the difference."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the unseen",
+    "affirmationChoiceA": "operates",
+    "affirmationPhraseA": "The unseen continues operating in the territory regardless of what I can perceive. What is happening here that is not available to perception: I move through it without registering it, which is not the same as it not being here. I am inside what I cannot see.",
+    "affirmationChoiceB": "surfaces",
+    "affirmationPhraseB": "The unseen becomes partially available in this part of the territory. Not through effort; through the depth of accumulated passage. Something that was operating below the threshold of perception has come up. I did not earn this. I accumulated it.",
+    "effects": "Impression"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "surrender",
+    "affirmationChoiceA": "happens",
+    "affirmationPhraseA": "Surrender arrives in the territory. Not as defeat; as the recognition that what the territory is doing is going to continue regardless of what I do in response to it. Something releases. The haunting continues. I am in it. I was always in it.",
+    "affirmationChoiceB": "is withheld",
+    "affirmationPhraseB": "Surrender does not come. I hold against what the territory is asking of me. Whether this is resistance or endurance or simply the refusal of the haunting to be resolved is not yet clear. I continue, holding. The territory continues too.",
+    "effects": "Static"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "refusal",
+    "affirmationChoiceA": "holds",
+    "affirmationPhraseA": "Refusal holds through the territory. The haunting lies precisely in its refusal to stop. I am inside that logic now, carrying a refusal that is not identical to a choice, that does not require renewal, that simply continues. The refusal and I are not the same thing. We travel together.",
+    "affirmationChoiceB": "breaks",
+    "affirmationPhraseB": "Refusal gives in the territory. What was being held against begins to pass through. I do not choose to stop refusing; the refusal simply becomes unavailable. The territory moves through what was being held. I am moved through with it."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "creation",
+    "affirmationChoiceA": "happens through",
+    "affirmationPhraseA": "Creation moves through me in the territory. Something is made that was not here before, produced not by decision but by the passage itself, by what has been accumulated and what the territory asked in response. The script is also this. I did not make the script alone.",
+    "affirmationChoiceB": "is incomplete",
+    "affirmationPhraseB": "Creation breaks off. I am in the middle of making something and the territory does not provide what is needed to continue. What is made is incomplete. The incompleteness is part of what the territory produces. I leave it here. It is still making."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image6.jpg",
+    "phrase": "destruction",
+    "affirmationChoiceA": "clears",
+    "affirmationPhraseA": "Destruction opens space in the territory that was not available before. What is being taken apart was holding something back. I move through the clearing without needing to understand what was removed in order to use what has been made available.",
+    "affirmationChoiceB": "continues",
+    "affirmationPhraseB": "Destruction continues in the territory past what I intended or expected. What was being cleared is clearing further. The territory has taken the undoing past the point that was meant. I am inside a larger dismantling than the one I arrived at."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the mark made",
+    "affirmationChoiceA": "remains",
+    "affirmationPhraseA": "The mark I made holds in the territory. Something was here that will be here after I have left. Prior presences left marks. I am also a prior presence to whoever comes next. This is the inscription. This is the dissemination. I am already a ghost here.",
+    "affirmationChoiceB": "is not found",
+    "affirmationPhraseB": "The mark passes unread through the territory. What was left is here but no one who comes through will find it, or they will find it and not recognise it, or they will recognise it as something else. The mark is not communication. It is residue. I am residue."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "mourning",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "Mourning surfaces in the territory. Something that was moved past too quickly is back. I called it by a different name when it happened. Here, in the territory, it presents itself as what it was. I had been waiting for this without knowing I was waiting.",
+    "affirmationChoiceB": "is the proof",
+    "affirmationPhraseB": "Mourning confirms what was lost. To grieve something is to acknowledge that it mattered, that I was changed by it, that the changing did not stop when the thing ended. The grief is not the problem. The grief is the proof. I am the proof.",
+    "effects": "Warning"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image7.jpg",
+    "phrase": "the plain",
+    "affirmationChoiceA": "is received",
+    "affirmationPhraseA": "The plain arrives in the territory without ornament. I am in the space of the banal, the ordinary, the thing that might just be a leak. Whether something is present here beyond what is plainly visible is a question the territory will not answer directly.",
+    "affirmationChoiceB": "conceals",
+    "affirmationPhraseB": "The plain holds more than it shows. I move through the ordinary surface of the territory knowing that what appears as plain is also a layer, that the undistinguished may be a threshold, that the banal has its own depth. I have been here before and not seen it.",
+    "effects": "Warning"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "layering",
+    "affirmationChoiceA": "continues",
+    "affirmationPhraseA": "Layering builds in the territory around me. What I perceive now is a function of what has been endured. The territory does not announce what it has added to itself. I find, at a certain depth, that I am seeing differently. I did not notice the change as it happened.",
+    "affirmationChoiceB": "is visible",
+    "affirmationPhraseB": "Layering surfaces into my perception. What the territory has placed over itself, layer by layer, through the accumulated passage of prior presences, is momentarily legible. I am reading the depth of the territory's history. I am also part of it now."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image6.jpg",
+    "phrase": "movement",
+    "affirmationChoiceA": "continues",
+    "affirmationPhraseA": "Movement continues through the territory. Something is going in a direction. Whether this direction was chosen or found or assigned by the territory is not a question the movement itself provides the answer to. I am going. That is what I know.",
+    "affirmationChoiceB": "is felt as pull",
+    "affirmationPhraseB": "Movement arrives as pull rather than decision. The territory has a direction in it and I am going in that direction, which feels like choosing but is also being moved. I find myself going north. I am not certain I chose north."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "stillness",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "Stillness descends into the territory and I am inside it. What was in motion is not in motion. I am present in the territory without the mediation of movement. This is what it is like here when the passage pauses. I am also what it is like here.",
+    "affirmationChoiceB": "is broken",
+    "affirmationPhraseB": "Stillness ends. I am moved back into passage before the stillness has finished. What the territory was offering in the quiet is now no longer being offered. I continue, carrying what was given in the interval, which is also what was taken."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "seeing",
+    "affirmationChoiceA": "changes",
+    "affirmationPhraseA": "Seeing shifts through the territory. What is visible is a function of the depth of accumulated passage. I did not gain this by trying. The territory altered my perception by being moved through. I am now someone who sees this. I cannot go back to not seeing it.",
+    "affirmationChoiceB": "fails",
+    "affirmationPhraseB": "Seeing obscures as much as it reveals in this part of the territory. I look at what is here and the looking produces its own distortions. Something is seen that is my seeing of it as much as it is the thing itself. I am part of what I am looking at.",
+    "effects": "Static"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "blindness",
+    "affirmationChoiceA": "is named",
+    "affirmationPhraseA": "Blindness is named: what cannot be seen here, what I have been trained not to notice, what is actively avoided. Naming the blindness does not end it. It is the mark I leave to say: I could not see this, and I knew it. The mark and the blindness remain.",
+    "affirmationChoiceB": "operates",
+    "affirmationPhraseB": "Blindness continues to operate through the territory without being acknowledged. What I am not seeing is shaping the passage regardless. The territory holds what I cannot perceive and it shapes what I do anyway. I am shaped by what I cannot see."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "desire",
+    "affirmationChoiceA": "is recognised",
+    "affirmationPhraseA": "Desire surfaces as a ghost of itself: made from its own remnants, creating itself from what was wanted and not received, from what was received and wanted more of. I move through the territory with it, which changes the territory. Desire makes itself its own ghost.",
+    "affirmationChoiceB": "exceeds",
+    "affirmationPhraseB": "Desire overflows what I can contain in the territory. What was wanting has become something larger than wanting. The territory is receiving the excess. Something is being left here that is harder to name than a mark. I am leaving it anyway.",
+    "effects": "Impression"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "numbness",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "Numbness settles into me in the territory. Not indifference by choice; the body's response to what has been asked of it in accumulated passage. What was felt before has not been lost. It has been temporarily covered. I am covered. I continue.",
+    "affirmationChoiceB": "recedes",
+    "affirmationPhraseB": "Numbness thins and something underneath becomes available again. I can feel the territory pressing against me. What was covered begins to surface. Being affected is uncomfortable and is also proof of being present. I am present. I am being proved.",
+    "effects": "Impression"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the remnant",
+    "affirmationChoiceA": "persists",
+    "affirmationPhraseA": "The remnant remains in the territory after what it was part of has dispersed. I find it here: the trace of a prior whole, the fragment that the dissemination left behind. Something was passed on from here. This is what could not be passed on.",
+    "affirmationChoiceB": "is carried",
+    "affirmationPhraseB": "The remnant is carried out of the territory with me. Something that belonged to this space and to the prior presences who moved through it is now in my passage. I am now part of the dissemination. I carry what I could not leave."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the pause",
+    "affirmationChoiceA": "is given",
+    "affirmationPhraseA": "The pause is given. I did not arrive at it. The territory opened a space in which the haunting, temporarily, is not pressing forward. The pause does not require anything in return. It is mercy in the form that mercy takes here. I receive it.",
+    "affirmationChoiceB": "closes",
+    "affirmationPhraseB": "The pause closes and the territory resumes. What was paused was not ended. The haunting does not resolve, only defers. I am back in it, which was always where I was. The pause was the interval. I am grateful for the interval. The interval is over."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the wager",
+    "affirmationChoiceA": "is already made",
+    "affirmationPhraseA": "The wager is already made. I did not choose the terms; I arrived into a space where something had already been staked. What is at stake in the territory is prior to this particular passage. The passage adds to it. I add to it. I was already in it when I arrived.",
+    "affirmationChoiceB": "is lost",
+    "affirmationPhraseB": "The wager does not pay. What was at stake in this part of the territory does not return to me. The loss is registered. I continue. The territory holds the evidence of the transaction. I am part of the evidence.",
+    "effects": "Warning"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image7.jpg",
+    "phrase": "repetition",
+    "affirmationChoiceA": "is noticed",
+    "affirmationPhraseA": "Repetition surfaces. The territory has been here before, or I have been through this before, or both. What recurs does not recur identically: each return adds to what the territory holds, adds to what I carry. I am not the same person who came through last time.",
+    "affirmationChoiceB": "produces difference",
+    "affirmationPhraseB": "Repetition produces difference. Passing through the same space again is not passing through the same space. I am different. The territory holds what happened last time. Returning is not returning to what was here before. I am what is different."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the surface",
+    "affirmationChoiceA": "is read",
+    "affirmationPhraseA": "The surface of the territory is encountered. I read what is presented: the territory as it appears before depth is accumulated, before sustained passage has altered perception. Something is present just outside the frame. I have not yet accumulated enough to see it.",
+    "affirmationChoiceB": "conceals",
+    "affirmationPhraseB": "The surface conceals. What is presented is the territory at its most legible, which is also the territory at its most managed. Below the surface, something is operating that the surface does not show. I am on the surface. Something is below me."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "depth",
+    "affirmationChoiceA": "accumulates",
+    "affirmationPhraseA": "Depth builds through the territory. What is available to perception now was not available at the beginning of this passage. Seeing more is not announced. It becomes available at a certain depth, through a certain accumulation, without being given. I am at that depth now.",
+    "affirmationChoiceB": "is reached",
+    "affirmationPhraseB": "Depth surfaces. I am in a part of the territory that has been collectively encountered enough times that something additional is here, held by the accumulated passage of prior presences. I can see it. It was not here before. Or I was not here enough before to see it."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "residue",
+    "affirmationChoiceA": "is found",
+    "affirmationPhraseA": "Residue surfaces in the territory. What prior presences left that could not be taken with them: it is here, unreadable as to origin, available to me as evidence of prior event without explanation of what the event was. I was a prior presence once. I may be one now.",
+    "affirmationChoiceB": "is left",
+    "affirmationPhraseB": "Residue is left by me in the territory. Something of this passage will remain here after I have moved on. I am not aware of exactly what I am leaving. The territory will hold it regardless. I will not know what I left here.",
+    "effects": "Impression, Entrance"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image7.jpg",
+    "phrase": "the blocked",
+    "affirmationChoiceA": "is encountered",
+    "affirmationPhraseA": "The blocked holds in the territory. I am at a place that does not open. The passage that seemed available is not available from here. The territory has not provided a reason. I am on this side of it. I have been on this side before.",
+    "affirmationChoiceB": "is moved around",
+    "affirmationPhraseB": "The blocked is held at by me. Something is not passable and I remain at its edge. This is not failure. This is the territory having its own designs. I am being held here for now. I do not know yet what it is holding me for."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "the trace",
+    "affirmationChoiceA": "is found",
+    "affirmationPhraseA": "The trace surfaces in the territory. I am reading evidence of prior presence that was not left as communication. It was left as the residue of movement, of passage, of having been here. I read it knowing its source is unavailable. I am reading something that was not meant to be read.",
+    "affirmationChoiceB": "is left",
+    "affirmationPhraseB": "The trace is made by me in the territory. What is being left here is not a message. It is dissemination: something passed on that cannot be recalled, that will be read by whoever comes next in whatever way they bring to the reading. I will not know how it is read."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image3.jpg",
+    "phrase": "the body's knowledge",
+    "affirmationChoiceA": "arrives",
+    "affirmationPhraseA": "The body's knowledge surfaces before the script can account for it. Something in the territory was registered by the body that has not yet been processed into language. I am inside knowledge that has not yet become known. The body is ahead of me.",
+    "affirmationChoiceB": "is trusted",
+    "affirmationPhraseB": "The body's knowledge is followed through the territory. I move according to what the body has understood before language arrived. This is an older form of navigation. The territory receives it. I trust the body more than I trust my knowing of the body."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "prior presence",
+    "affirmationChoiceA": "is felt",
+    "affirmationPhraseA": "Prior presence registers in the territory. I am not the first to have been here. What happened here before has left a charge in the space. I am moving through what prior presences produced by their own passage. I am inside their aftermath.",
+    "affirmationChoiceB": "marks the space",
+    "affirmationPhraseB": "Prior presence marks the territory in ways I can partially read. The bloodstains, the shifted image, the charged cell: these are the residue of prior passage, available to me as I accumulate enough depth to receive them. I was not ready for this before. Now I am."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback2.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the debt",
+    "affirmationChoiceA": "is carried",
+    "affirmationPhraseA": "The debt arrives through the territory. What is owed regardless of personal guilt, what is inherited from prior presences who made this space what it is. I did not make this. I am in it. I did not make the territory. I am in the territory.",
+    "affirmationChoiceB": "is acknowledged",
+    "affirmationPhraseB": "The debt is named. I hold the word for what is owed in this territory, what the territory carries, what passing through it means to carry in return. Naming is not repayment. It is the honest record of what has been inherited. I inherit. I record."
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback3.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "the pause before speaking",
+    "affirmationChoiceA": "holds",
+    "affirmationPhraseA": "The pause before speaking holds. What is ready to be said waits. The territory requires me to stay with what is not yet words, to let the script wait for what is actually true rather than what is immediately available. I am in the pause. The pause is longer than I expected.",
+    "affirmationChoiceB": "breaks",
+    "affirmationPhraseB": "The pause before speaking ends and I speak into the territory. What was held is now in the record, for better or for worse. The speaking does not know yet if it was the right time. The territory receives it either way. I spoke. I am in the record now.",
+    "effects": "Entrance"
+  },
+  {
+    "cardback": "spiritscripts/images/secondary/cardback1.png",
+    "cardfront": "spiritscripts/images/primary/image4.jpg",
+    "phrase": "before this",
+    "affirmationChoiceA": "surfaces",
+    "affirmationPhraseA": "Before this surfaces while moving through the territory. What I was before this journey, before this version, before the script began: it presses through into the present passage and I am briefly both. I do not know which one is moving through the territory.",
+    "affirmationChoiceB": "recedes",
+    "affirmationPhraseB": "Before this holds its distance in this part of the territory. What was carried in from before is present but not available here. The territory requires only what I am now. The before is still there. It waits at the edge of what I can see.",
+    "effects": "Entrance"
+  }
+]

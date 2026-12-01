@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Joni Schinkel</title>
+  <meta content="Webdev, design, project management in vancouver" name="description">
+  <meta content="Joni Schinkel" property="og:title">
+  <meta content="Webdev, design, project management in vancouver" property="og:description">
+  <meta content="https://jschinkel.com/images/j-momentsafter.jpg" property="og:image">
+  <meta content="Joni Schinkel" property="twitter:title">
+  <meta content="Webdev, design, project management in vancouver" property="twitter:description">
+  <meta property="og:type" content="website">
+  <meta content="summary_large_image" name="twitter:card">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="css/main.css" rel="stylesheet" type="text/css">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link href="images/favicon.jpg" rel="shortcut icon" type="image/x-icon">
+  <link href="images/webclip.jpg" rel="apple-touch-icon">
+</head>
+<body class="body">
+  <div class="sec-main">
+    <div id="nav" class="menu"></div>
+    <div id="qabout" class="about-box active">
+      <p class="about-line">Joni is an artist and arts worker doing webdev, experimental media, &amp; arts organizing.</p>
+      <button id="email-copy" class="email-btn" type="button" data-email="contact@jschinkel.com" aria-label="Copy email address">
+        <span class="email-label">✉ contact@jschinkel.com</span>
+      </button>
+    </div>
+    <div id="float-layer" class="float-layer" aria-hidden="true"></div>
+    <div id="meta-ui" aria-hidden="true"></div>
+  </div>
+  <script src="js/soft.js" type="text/javascript"></script>
+  <script src="js/main.js" type="text/javascript"></script>
+  <script>
+  SoftColorBG.start({
+    bg: '#f7e9f5',
+    colors: ['#300af2','#0014eb','#eb8100','#000000','#f57fe4'],
+    alpha: 0.40,
+    blobCount: 6,
+    baseRadius: 220,
+    radiusJitter: 0.35,
+    speed: 0.005,
+    blurPx: 60,
+    fpsCap: 60,
+    respectReducedMotion: false
+  });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0GWQESRJMM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0GWQESRJMM');
+  </script>
+</body>
+</html>
